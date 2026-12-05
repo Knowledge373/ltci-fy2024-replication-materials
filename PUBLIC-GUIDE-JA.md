@@ -18,6 +18,7 @@
 | 本文図1・補足S-M5：全国分布地図 | [全国図（島嶼を含む）と出典](NATIONAL-MAP-JA.md)を別ファイルで掲載。区域対応表と作図コードは、同ページから別の作図用ZIPで入手できます。作図には配布元の行政区域データが必要です。 |
 | 本文図2・補足表S1：収納率の分布・記述統計 | 固定分析入力（`data/common_input_1573.csv`）。記述統計は下記のPython手順で生成。掲載図版は同梱していません。 |
 | 本文図3・補足表S2〜S4：全国の調整後関連差・診断 | 全国加法モデルと実在16セルモデルの推定・診断を下記のPython手順で生成。 図3Aの数値は出力先の `cr2/TARGET12_RESULTS.csv`、図3Bの数値は `fixed_model_reconstruction/CELL16_FOUR_CONTRASTS.csv` を参照。 |
+| 本文図4・Ⅲ4の追加3対比 | ZIPの `run_figure4.py` で図の推定値・保険者数と追加3対比を再計算。作図、各出力の内容はZIP内の `docs/FIGURE4_JA.md` を参照。 |
 | 本文表2・補足表S5〜S6・補足S7：補助比較と感度分析 | 比較群選定は `support_selection/README.md`、指定R環境の推定・全固定幅の同等性検定・診断は `sensitivity/README.md`。全境界値とモデル別診断のCSVは再計算して生成するファイルです。 |
 | 本文表3A・3B：重み別の推定と上位除外 | `exploration/run_all.py` で生成。本文表3Bの共通除外後の値は [集計CSV](table3b_common_exclusion16.csv)でも参照できます。 |
 | 本文表4：追加2対比 | [結果CSV](table4_additive_cell16.csv)。ZIP内 `contrast_extension/results/ADDITIVE_CELL16_COMPARISON.csv` に保存比較表も収録。専用入口は16セルモデルを再計算し、加法モデルの保存値と並べます。この2対比の同等性は検定していません。 |
@@ -33,6 +34,7 @@ ZIPの最上位からPython 3.12系で実行します。出力先はまだ存在
 python -m pip install -r requirements.txt
 python run_all.py --out ../analysis-output --scope deterministic
 python contrast_extension/run_cell16_additional_contrasts.py --out ../contrast-output
+python -B run_figure4.py --out ../figure4-output
 ```
 
 同等性検定を含む感度分析には、ZIP内の `sensitivity/README.md` に示すR環境が必要です。Pythonのみでは同等性を再計算しません。
