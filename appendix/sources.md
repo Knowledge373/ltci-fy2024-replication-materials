@@ -1,6 +1,6 @@
 # 資料と文献
 
-[ウェブ附録 目次](README.md)　｜　[全国納期一覧](../README.md)　｜　[PDF（該当箇所 12頁）](../ltci-fy2024-supplement.pdf)
+[附録目次](README.md)　｜　[資料一覧](../README.md)　｜　[図表別の再現方法](../PUBLIC-GUIDE-JA.md)　｜　[PDF（該当箇所 12頁）](../ltci-fy2024-supplement.pdf)
 
 <a name="materials"></a>
 

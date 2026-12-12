@@ -1,6 +1,6 @@
 # 補助比較、感度分析と同等性検定
 
-[ウェブ附録 目次](README.md)　｜　[全国納期一覧](../README.md)　｜　[PDF（該当箇所 8～10頁）](../ltci-fy2024-supplement.pdf)
+[附録目次](README.md)　｜　[資料一覧](../README.md)　｜　[図表別の再現方法](../PUBLIC-GUIDE-JA.md)　｜　[PDF（該当箇所 8～10頁）](../ltci-fy2024-supplement.pdf)
 
 [補助比較](#s5a)　／　[群別背景](#s5b)　／　[予測範囲](#s5c)　／　[同等性検定](#s6)　／　[数値診断](#s7)
 

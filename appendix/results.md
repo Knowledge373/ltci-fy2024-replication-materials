@@ -1,6 +1,6 @@
 # 納期回数・仮算定の有無別にみた収納率
 
-[ウェブ附録 目次](README.md)　｜　[全国納期一覧](../README.md)　｜　[PDF（該当箇所 6～8頁）](../ltci-fy2024-supplement.pdf)
+[附録目次](README.md)　｜　[資料一覧](../README.md)　｜　[図表別の再現方法](../PUBLIC-GUIDE-JA.md)　｜　[PDF（該当箇所 6～8頁）](../ltci-fy2024-supplement.pdf)
 
 [記述統計](#s1)　／　[重み別推定](#s2)　／　[除外時の変化](#s3)　／　[共通差の分解](#s3a)　／　[4対比](#s4)
 

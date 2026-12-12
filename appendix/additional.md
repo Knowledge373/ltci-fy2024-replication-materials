@@ -1,6 +1,6 @@
 # 月配置と分類根拠に着目した追加分析
 
-[ウェブ附録 目次](README.md)　｜　[全国納期一覧](../README.md)　｜　[PDF（該当箇所 11頁）](../ltci-fy2024-supplement.pdf)
+[附録目次](README.md)　｜　[資料一覧](../README.md)　｜　[図表別の再現方法](../PUBLIC-GUIDE-JA.md)　｜　[PDF（該当箇所 11頁）](../ltci-fy2024-supplement.pdf)
 
 [7月開始の年9回と他の日程との比較](#s8a)　／　[分析対象を変えた場合の比較](#s8b)
 
