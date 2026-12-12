@@ -6,6 +6,7 @@
 - [同一覧（CSV）](fy2024-insurer-payment-schedules.csv)
 - [厚生労働省提供の国調査・保険者別回答（CSV）](mhlw-fy2024-survey-monthly-collection-by-insurer.csv)：[出所・項目の説明](MHLW-SURVEY-FY2024-JA.md)
 - [ウェブ附録（PDF）](ltci-fy2024-supplement.pdf)：分類方法、追加結果、数値診断
+- [ウェブ附録の追加分析（集計・再計算用ZIP）](ltci-fy2024-appendix-analysis.zip)
 - [主要図表・再計算の案内](PUBLIC-GUIDE-JA.md)
 - [島嶼を含む仮算定の全国図](NATIONAL-MAP-JA.md)
 - [再計算用データ・コードと使い方（ZIP）](ltci-fy2024-data-code.zip)
