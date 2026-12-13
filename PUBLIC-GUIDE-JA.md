@@ -8,11 +8,13 @@
 | 図1　仮算定の全国分布 | [島嶼を含む全国図と作図方法](NATIONAL-MAP-JA.md)・[補足S-M5](appendix/methods.md#s-m5) |
 | 表2　介護保険事務調査との照合 | [照合と個別照会](#t2)・[保険者別回答の出所と名称の対応](MHLW-SURVEY-FY2024-JA.md) |
 | 図2　仮算定の有無・納期回数と調整後収納率の差 | [全国加法モデルと実在16セルモデル](#f2)・[作図](#figures) |
-| 図3　仮算定の有無・納期回数別の調整後収納率 | [16通りの組合せ](#f3)・[作図](#figures) |
+| 図3　仮算定の有無・納期回数別の調整後収納率差（仮算定なし・年8回基準） | [16通りの組合せと基準との差](#f3)・[作図](#figures) |
 | 表3　重み別の推定 | [4通りの重みによる7対比](#t3)・[調定額上位16保険者を除いた場合との比較](#s2c) |
 | 表4　仮算定ありの年12回・年6回との比較 | [両モデルの再計算](#t4)・[表4の数値（CSV）](table4_additive_cell16.csv)・[比較群の保険者数と都道府県数](appendix/methods.md#table4) |
 
-[補足図S1と補足表S1](#s1)　｜　[補足表S2～S4](#f2)　｜　[補足表S5・S6と補足S7](#s5)　｜　[月配置別の比較（S8a）](#monthly)　｜　[分類根拠別の分析（S8b）](#subset)
+[補足図S1と補足表S1](#s1)　｜　[補足表S2～S4](#f2)　｜　[補助比較（S5）](#s5)　｜　[同等性検定（S6）](#s6)　｜　[数値診断（S7）](#s7)　｜　[月配置別の比較（S8a）](#monthly)　｜　[分類根拠別の分析（S8b）](#subset)
+
+実行手順　[主分析](#main-run)　｜　[図2・図3の作図](#figures)　｜　[表3・表4、補足表S3a・S8aの追加分析](#model-run)　｜　[Rを用いる分析](#s5)
 
 <a name="t1"></a>
 
@@ -40,7 +42,7 @@ python match_fy2024.py --input inputs --out survey_results
 | `classification_table.csv` | 表2A。国調査の月割徴収と本研究の仮算定の有無を集計。判定が異なるのは99保険者と12保険者の計111保険者。 |
 | `first_month_table.csv` | [補足表S-M1b](appendix/definitions.md#s-m1b)。CSVでは初回分析月が8月と9月の保険者を分けて示し、附録では合算。 |
 
-表2Bと[補足表S-M1c](appendix/definitions.md#s-m1c)の回答75・未回答36は、著者が保管する個別照会記録の集計である。国への回答を収めたCSVからは集計できない。
+表2Bと[補足表S-M1c](appendix/definitions.md#s-m1c)は、著者が111保険者に個別に照会した記録から集計した。回答75保険者と未回答36保険者の内訳は[個別照会の集計表](MHLW-SURVEY-FY2024-JA.md#inquiries)に示した。
 
 <a name="main-run"></a>
 
@@ -55,7 +57,7 @@ python -B run_all.py --out ../analysis-output --scope deterministic
 
 この処理で、記述統計、全国加法モデル、重み別の推定、実在16セルモデルの固定4対比、比較群の選定までを実行する。以下では主分析の出力先 `analysis-output/` を起点にファイル名を示す。図2Cと図3の数値、画像の作成、表3・表4の比較表、Rを用いる分析にはそれぞれ別のコマンドを使う。
 
-収納率の差は、列名の末尾が `_fraction` のときは比率で表している。100倍すると、論文で用いたパーセントポイント（pp）になる。`_pp` の列はそのまま読む。差は丸め前の値から求め、最後に表示桁数に丸める。
+収納率差の列名が `_fraction` で終わる場合は100倍してパーセントポイント（pp）に換算する。`_pp` で終わる場合はそのまま読む。差は丸め前の値から求め、最後に表示桁数に丸める。
 
 <a name="figures"></a>
 
@@ -72,13 +74,15 @@ python -B plot_figures.py --out ../figures
 
 <a name="f2"></a>
 
-### 図2　調整後収納率の差
+### 図2　仮算定の有無・納期回数と調整後収納率の差
 
 | 対応箇所 | 推定した内容 | 出力ファイル |
 | --- | --- | --- |
 | 図2A・[補足表S2](appendix/results.md#s2) | 全国加法モデルの仮算定なし－あり | 主分析の `cr2/TARGET12_RESULTS.csv` の `provisional_none` |
 | 図2B・[補足表S4A](appendix/results.md#s4a) | 実在16セルモデルで計算前に固定した4対比 | 主分析の `fixed_model_reconstruction/CELL16_FOUR_CONTRASTS.csv` |
 | 図2C・[補足表S4B](appendix/results.md#s4b) | 既存の結果を見た後に選択した3対比 | `figure4-output/CELL16_EXTRA_THREE_CONTRASTS.csv` |
+
+図2Aの差は、[主分析](#main-run)で得た `provisional_none` 行の `estimate_fraction`（0.005908365…）を100倍し、小数第3位に丸めた＋0.591ppである。
 
 図2Cは、仮算定なしの年10回－8回、年10回－9回、仮算定ありの年12回－10回の順に並ぶ。補足表S4の両群都道府県数は `overlap_prefectures`、両群がある都道府県内の保険者数は `positive_overlap_n` と `negative_overlap_n` で確認できる。
 
@@ -89,9 +93,11 @@ python -B plot_figures.py --out ../figures
 <a name="f3"></a>
 <a name="f4"></a>
 
-### 図3　仮算定の有無と納期回数の16通りの組合せ
+### 図3　仮算定の有無・納期回数別の調整後収納率差（仮算定なし・年8回基準）
 
-`figure4-output/FIGURE4_POINTS.csv` の `panel` が `a` の16行を用いる。`adjusted_rate_percent` は調整後収納率（％）、`offset_pp` は仮算定なし・年8回の調整後収納率（95.1703％）との差、`insurer_count` は各組合せの保険者数である。保険者がいない4区分は図中に点を置かない。
+[作図用の数値を出力](#figures)し、`figure4-output/FIGURE4_POINTS.csv` の `panel` が `a` の16行を用いる。各点の値は `offset_pp`、保険者数は `insurer_count` にある。保険者がいない4区分には点を置かない。
+
+`offset_pp` は、各組合せの調整後収納率（`adjusted_rate_percent`）から仮算定なし・年8回の調整後収納率（`origin_percent`）を引いた値である。基準の収納率は図注に95.170％と示し、差の計算には丸め前の値を用いた。
 
 `panel` が `b` の2行は[補足S-M2](appendix/methods.md#s-m2)の全国加法モデルによる仮算定あり・なしの調整後収納率である。`figure4-output/FIGURE4_CONTRAST_LABELS.csv` の `no10_minus_yes12` は本文表4Aの実在16セルモデルの差、`no_minus_yes` は本文図2Aの共通差に対応する。
 
@@ -113,21 +119,28 @@ python -B plot_figures.py --out ../figures
 python recheck.py --zip inputs/ltci-fy2024-data-code.zip --schedule inputs/fy2024-insurer-payment-schedules.csv --out model_results
 ```
 
-本文表3・表4と補足表S3a・S8aの結果を `model_results/` に出力する。補足表S3aには `decomposition.csv` のうち仮算定の両区分がある年4・6・7・8・9・10回の行を用いる。
+本文表3・表4と補足表S3a・S8aの結果を `model_results/` に出力する。補足表S3aには `decomposition.csv` のうち仮算定の両区分がある年4・6・7・8・9・10回の行を用いる。保険者数は「あり／なし」の順に示し、同回数差は「なし－あり」で求めた。
 
 <a name="t3"></a>
 
 ### 表3　全国加法モデルの重み別の推定
 
-`table3_weights.csv` には7対比を4通りの重みで推定した結果が並ぶ。列は左から保険者等重み、普通徴収現年度調定額、年度末第1号被保険者数、代理量の順である。[重みの定義と原資料](DATA-JA.md#annual)も参照。
+[追加分析](#model-run)で出力する `table3_weights.csv` には、7対比を4通りの重みで推定した結果が並ぶ。推定値の列は左から保険者等重み、普通徴収の現年度調定額（Ao）、年度末第1号被保険者数（N）、代理量（N×Ao/T）の順である。Tは普通徴収と特別徴収の現年度調定額の合計である（[重みの定義](DATA-JA.md#weights)・[原資料](DATA-JA.md#annual)）。
 
 上3行は仮算定なし－あり、年9回－8回、年10回－8回の共通係数である。下4行は、仮算定なしの年9回・年10回から、仮算定ありの年12回又は年6回を引いた差である。等重み列の下4行は本文表4の全国加法モデルの点推定に一致する。
+
+本文Ⅲの7で示した保険者規模別の調定額と調整前の収納率差は、[主分析](#main-run)の次の出力にある。
+
+| 本文の数値 | 出力ファイル | 行と列 |
+| --- | --- | --- |
+| 年度末第1号被保険者数が上位4分の1の393保険者で、全国の普通徴収現年度調定額の81.72％を占めた。 | `exploration/institution_size/size_quartiles.csv` | `size_quartile` が `Q4` の行の `n` と `ordinary_assessed_share_national_pct` |
+| 普通徴収現年度調定額で重み付けした調整前の収納率差（仮算定なし－あり）は−0.034ppであった。 | `exploration/weights/RAW_COMPARISONS8.csv` | `scheme` が `ordinary_current_assessment`、`contrast` が `no_minus_yes` の行の `raw_difference_pp` |
 
 <a name="s2c"></a>
 
 ### 補足表S2C　調定額上位16保険者を除いた場合との比較
 
-[補足表S2C](appendix/results.md#s2c)では、[主分析](#main-run)の `exploration/external_work/policy8_points.csv` の `target` が `all` の行を全数、`exclude_Ao_top16` の行を[除外後の推定（CSV）](table3b_common_exclusion16.csv)に用いる。どの重みでも、普通徴収現年度調定額の上位16保険者を除いた。
+[補足表S2C](appendix/results.md#s2c)では、[主分析](#main-run)の `exploration/external_work/policy8_points.csv` の `target` が `all` の行を全数、`exclude_Ao_top16` の行を[除外後の推定（CSV）](table3b_common_exclusion16.csv)に用いる。普通徴収の現年度調定額が多い順（同額の場合は研究IDの昇順）に上位1％に当たる16保険者を除き、4通りの重みすべてで同じ1,557保険者を対象とした。
 
 各重みで `estimate_pp` の値を読む。補足表S2Cの最終列「12回あり－8回なし」は、`annual_12` から `provisional_none` を引いて求める。本文表3の下4行と差を取る向きが異なる。
 
@@ -135,7 +148,7 @@ python recheck.py --zip inputs/ltci-fy2024-data-code.zip --schedule inputs/fy202
 
 ### 表4　仮算定ありの年12回・年6回との比較
 
-`table4_additive_cell16.csv` が[表4のCSV](table4_additive_cell16.csv)に対応する。Aは仮算定ありの年12回（168保険者）、Bは年6回（169保険者）を比較対象とした。年9回は開始月を問わず、年6回の仮算定ありには11通りの月配置を含めた。
+[追加分析](#model-run)で出力する `table4_additive_cell16.csv` が[表4のCSV](table4_additive_cell16.csv)に対応する。Aは仮算定ありの年12回（168保険者）、Bは年6回（169保険者）を比較対象とした。年9回は開始月を問わず、年6回の仮算定ありには11通りの月配置を含めた。
 
 - 各段で、仮算定なしの年9回（167保険者）又は年10回（268保険者）から比較対象を引く。各対比につき全国加法モデルと実在16セルモデルの2行、合わせて8行である。4対比は事後に選択し、多重性の調整や同等性検定は行っていない。
 - `table4_groups.csv` には両群の保険者数、都道府県数、両群がある都道府県数とその中の保険者数を収録した。[標準誤差・自由度と比較群の集計](appendix/methods.md#table4)に詳しい計算方法を記した。
@@ -152,9 +165,9 @@ python -B contrast_extension/run_cell16_additional_contrasts.py --output-dir ../
 
 ### 補足表S8a　納期の月配置を区別した場合
 
-`S8a_monthly_contrasts.csv` の5行が[補足表S8a](appendix/additional.md#s8a)の5対比に対応する。全国18セルモデルでは、仮算定なしの年8回と年9回をそれぞれ7月開始の毎月納付とそれ以外に分けた。いずれも事後分析である。
+[追加分析](#model-run)で出力する `S8a_monthly_contrasts.csv` の5行が[補足表S8a](appendix/additional.md#s8a)の5対比に対応する。全国18セルモデルでは、仮算定なしの年8回と年9回をそれぞれ7月から毎月納期を設ける保険者とそれ以外に分けた。いずれも事後分析である。
 
-例えば、仮算定なしの年10回から年9回を引いた差は、[図2C](#f2)では年9回の全167保険者を比較対象として＋0.096pp、補足表S8aでは7月開始の毎月納付の157保険者を比較対象として＋0.097ppとなる。
+例えば、仮算定なしの年10回から年9回を引いた差は、[図2C](#f2)では年9回の全167保険者を比較対象として＋0.096pp、補足表S8aでは7月から毎月納期を設ける157保険者を比較対象として＋0.097ppとなる。
 
 <a name="subset"></a>
 
@@ -166,16 +179,47 @@ python -B contrast_extension/run_cell16_additional_contrasts.py --output-dir ../
 
 ## 補足表S5・S6と補足S7　補助比較と感度分析
 
-比較群の選定結果は[主分析](#main-run)の `support_selection/RETAINED_SETS.csv` で確認できる。推定と同等性検定では、本文用ZIPに収録した対象保険者のIDを用いる。`sensitivity/README.md` に従ってR環境を用意し、`/path/to/R` にR本体又は起動スクリプトを指定する。次のコマンドは本文用ZIPの展開先で実行する。主分析も実行される。
+同じ都道府県で背景の近い保険者を選び、3通りの比較（P1～P3）を行った。比較相手を選ぶ際に許容する背景変数の差を「支持幅」といい、各変数の標準偏差（SD）を単位とする。[主分析](#main-run)の `support_selection/RETAINED_SETS.csv` に選定結果を示す。以下の推定と検定には本文用ZIPに収録した対象保険者のIDを使う。
+
+### Rを用いる分析の実行方法
+
+[本文用ZIP](ltci-fy2024-data-code.zip)の `sensitivity/README.md` に従って、R・stats 4.6.1、fwildclusterboot 0.14.3、dqrng 0.4.1を用意する。本文用ZIPの展開先で次のコマンドを実行する。`/path/to/R` にはR本体又はその起動スクリプトを指定する。`Rscript` は使用できない。
 
 ```bash
 python -B run_all.py --out ../analysis-output-with-r --scope all --r-command /path/to/R
 ```
 
-結果は `analysis-output-with-r/sensitivity/` に出力される。比較群の選定で許容する背景条件の差は標準偏差（SD）、同等性検定の判定幅は収納率の差（pp）で表す。
+このコマンドは主分析も実行する。以下のファイル名は `analysis-output-with-r/sensitivity/` を起点とする。
 
-- [補足表S5A](appendix/sensitivity.md#s5a)の推定値は `points/` と `tost/` にある。出力がD1－D0の場合、P1はそのまま、P2・P3は符号を反転すると補足表S5Aと同じ向きになる。両側の境界の対応は本文用ZIPの `OUTPUT_DICTIONARY_JA.md` を参照。
-- [補足表S5B](appendix/sensitivity.md#s5b)・[S5C](appendix/sensitivity.md#s5c)は群別の背景構成と予測範囲、[S6](appendix/sensitivity.md#s6)は同等性検定、[補足S7](appendix/sensitivity.md#s7)はfractional logitの計算診断を示す。判定幅ごとの結果は `tost/` の各比較の `THRESHOLDS.csv` にある。
+### 補足表S5　補助比較の結果
+
+- [S5A](appendix/sensitivity.md#s5a)のOLS差は `tost/`（0.5SDのP1・P3は `points/`）の各条件の `OLS_COEFFICIENTS.csv` で、`term` が `D` の行の `estimate_pp` を読む。fractional logitの差は `points/` の `FRACTIONAL_FIT_DIAGNOSTICS.csv` の `delta_pp` を用いる。出力上の差（D＝1の群－D＝0の群）は、P1ではそのまま、P2・P3では符号を反転して掲載した。
+- [S5B](appendix/sensitivity.md#s5b)の群別の背景構成は `SUPPORT_COMPOSITION_FRESH.json` にある。
+- [S5C](appendix/sensitivity.md#s5c)のD＝0・D＝1は、他の変数を固定し、対象保険者全員の制度群指標Dをそれぞれ0・1に置き換えた場合を示す。P1～P3の予測範囲と100％超の件数は `tost/` の各条件の `FIT_DIAGNOSTICS.csv`（0.5SDのP1・P3は `points/` の各条件の `OLS_PREDICTION_DIAGNOSTICS.csv`）にある。[補足S-M3](appendix/methods.md#s-m3)に比較ごとのDの定義を記した。
+
+<a name="s6"></a>
+
+### 補足表S6　同等性検定の判定と片側p値
+
+[上記のコマンド](#s5)で、支持幅1SDのP1・P2・P3と0.5SDのP2について両片側検定を行う。収納率差の判定幅は±0.01～±2.00ppを0.01pp刻みとした。4条件×200幅で計800幅、各幅に下側と上側があるため計1,600境界となる。
+
+`RUN_SUMMARY.json` の `status` が `COMPLETE_FULL_FIXED_SUPPORT`、`fresh_TOST_widths` が800、`fresh_TOST_boundaries` が1,600であることを確認する。出力先は順に `tost/P1/`、`tost/P2/`、`tost/P3/`、`tost/P2_k0p5/` である。
+
+| [補足表S6](appendix/sensitivity.md#s6)の項目 | 各条件のファイル | 読み方 |
+| --- | --- | --- |
+| 判定幅と判定 | `THRESHOLDS.csv`（200行） | `delta_pp` が判定幅、`tost_status` が通過（PASS）・非通過（NONPASS）・保留（HOLD）を示す。 |
+| 下側・上側の片側p値 | `BOUNDARIES.csv`（400行） | `j` は判定幅（pp）の100倍、`side` は下側（lower）又は上側（upper）。代表6幅は `j` が5、10、25、50、100、200の行から `official_p_unchanged` を読む。 |
+| 実使用数と保留の理由 | 同上 | `actual_M` は実使用数、`diagnostic_hold` は保留の有無、`hold_reasons` はその理由を示す。 |
+
+P2・P3は差の向きを反転するため、掲載時に上下の境界を入れ替え、対応する側のp値をそのまま用いる。どちらかの境界で診断上の保留があれば保留を優先する。保留がなければ、丸め前の片側p値が両境界とも1/60未満のときに通過とし、その他は非通過とする。詳細は[補足S-M3](appendix/methods.md#s-m3)・[S-M4](appendix/methods.md#s-m4)と本文用ZIPの `OUTPUT_DICTIONARY_JA.md` を参照。
+
+<a name="s7"></a>
+
+### 補足S7　fractional logitの数値診断
+
+[補足S7](appendix/sensitivity.md#s7)では、[Rを用いる分析](#s5)の出力のうち、`points/` 内の6条件（P1～P3の各1SD・0.5SD）を用いる。例えばP2のフォルダ名は `P2_k1` と `P2_k0p5` である。
+
+各条件の `FRACTIONAL_FIT_DIAGNOSTICS.csv` で収束と正規化スコアを、`FRACTIONAL_PREDICTION_DIAGNOSTICS.csv` で観測制度下・D＝0・D＝1の予測値を確認できる。推定した係数から収納率差を再計算した検算結果は `FRACTIONAL_RECONSTRUCTION_FRESH.json` にある。
 
 <a name="old-tables"></a>
 
