@@ -38,7 +38,7 @@ python match_fy2024.py --input inputs --out survey_results
 
 | `survey_results/` 内のファイル | 対応する集計 |
 | --- | --- |
-| `insurer_crosswalk.csv` | [都道府県と保険者名の照合](MHLW-SURVEY-FY2024-JA.md#matching)。1対1で対応する1,570保険者が対象。 |
+| `insurer_crosswalk.csv` | 見出しを除く全1,574行のうち、表2Aの集計対象は[1対1で照合](MHLW-SURVEY-FY2024-JA.md#matching)した1,570保険者（一致1,459、不一致111）。旧くすのき広域連合と構成3市の4行は「照合結果」が空欄である。 |
 | `classification_table.csv` | 表2A。国調査の月割徴収と本研究の仮算定の有無を集計。判定が異なるのは99保険者と12保険者の計111保険者。 |
 | `first_month_table.csv` | [補足表S-M1b](appendix/definitions.md#s-m1b)。CSVでは初回分析月が8月と9月の保険者を分けて示し、附録では合算。 |
 

@@ -5,7 +5,7 @@
 
 [ウェブ附録のPDF（全13頁）](../ltci-fy2024-supplement.pdf)　｜　[全国納期一覧](../schedules/README.md)　｜　[図表別の再現方法](../PUBLIC-GUIDE-JA.md)
 
-国調査との照合と著者による個別照会（本文表2）は[S-M1](definitions.md#s-m1)に、本文表4の推定値と比較対象は[S-M2](methods.md#table4)に示す。補助比較の方法は[S-M3](methods.md#s-m3)・[S-M4](methods.md#s-m4)、推定値は[表S5A](sensitivity.md#s5a)、同等性検定の結果は[表S6](sensitivity.md#s6)に示す。[全国納期一覧と再現用のデータ・コード](../README.md)はGitHubで公開している（[末尾参照](sources.md)）。
+国調査との照合と著者による個別照会（本文表2）は[S-M1](definitions.md#s-m1)に、本文表4の推定値と比較対象は[S-M2](methods.md#table4)に示す。補助比較の方法は[S-M3](methods.md#s-m3)・[S-M4](methods.md#s-m4)、推定値は[表S5A](sensitivity.md#s5a)、同等性検定の結果は[表S6](sensitivity.md#s6)に示す。
 
 ## 方法と資料
 
