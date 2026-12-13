@@ -1,6 +1,6 @@
 # 補助比較、感度分析と同等性検定
 
-[附録目次](README.md)　｜　[資料一覧](../README.md)　｜　[図表別の再現方法](../PUBLIC-GUIDE-JA.md)　｜　[PDF（該当箇所 9～11頁）](../ltci-fy2024-supplement.pdf)
+[ウェブ附録トップ](../README.md)　｜　[分析方法と補足図表の目次](README.md)　｜　[図表別の再現方法](../PUBLIC-GUIDE-JA.md)　｜　[PDF（該当箇所 9～11頁）](../ltci-fy2024-supplement.pdf)
 
 [補助比較](#s5a)　／　[群別背景](#s5b)　／　[予測範囲](#s5c)　／　[同等性検定](#s6)　／　[数値診断](#s7)
 
@@ -125,4 +125,4 @@
 
 ---
 
-[前へ　納期回数・仮算定の有無別にみた収納率](results.md)　｜　[附録目次](README.md)　｜　[次へ　月配置と分類根拠に着目した追加分析](additional.md)
+[前へ　納期回数・仮算定の有無別にみた収納率](results.md)　｜　[分析方法と補足図表の目次](README.md)　｜　[次へ　月配置と分類根拠に着目した追加分析](additional.md)

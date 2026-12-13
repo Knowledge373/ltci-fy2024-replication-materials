@@ -1,11 +1,6 @@
-# ウェブ附録（Web Appendix）
+# 分析方法と補足図表
 
-**介護保険料の普通徴収における仮算定・納期回数と現年度収納率の関連**  
-―2024年度の全1,573介護保険者の納期一覧と横断分析―
-
-[ウェブ附録のPDF（全13頁）](../ltci-fy2024-supplement.pdf)　｜　[全国納期一覧](../schedules/README.md)　｜　[図表別の再現方法](../PUBLIC-GUIDE-JA.md)
-
-国調査との照合と著者による個別照会（本文表2）は[S-M1](definitions.md#s-m1)に、本文表4の推定値と比較対象は[S-M2](methods.md#table4)に示す。補助比較の方法は[S-M3](methods.md#s-m3)・[S-M4](methods.md#s-m4)、推定値は[表S5A](sensitivity.md#s5a)、同等性検定の結果は[表S6](sensitivity.md#s6)に示す。
+[ウェブ附録トップ](../README.md)　｜　[通読・印刷用PDF（全13頁）](../ltci-fy2024-supplement.pdf)　｜　[図表別の再現方法](../PUBLIC-GUIDE-JA.md)
 
 ## 方法と資料
 
@@ -39,6 +34,6 @@
 | [S8b](additional.md#s8b) | 仮算定の分類を固定し、分類根拠に応じて分析対象を変えた追加分析 | 12 |
 | [資料と文献](sources.md#materials) | 公開資料、著者保管資料、[附録の引用文献](sources.md#references) | 13 |
 
-PDFと同じ節番号・図表番号を用いた。複数段の見出しは列ごとにまとめた。引用時の頁はPDFに従う。
+節・図表番号はPDFと共通。頁はPDFの通し番号を示す。
 
-[資料一覧](../README.md)　｜　[附録の冒頭から読む](definitions.md)　｜　[使用データと出典](../DATA-JA.md)
+[ウェブ附録トップ](../README.md)　｜　[判定基準から読む](definitions.md)　｜　[使用データと出典](../DATA-JA.md)

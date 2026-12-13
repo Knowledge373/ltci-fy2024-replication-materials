@@ -1,6 +1,6 @@
 # 図表別の再現方法
 
-[資料一覧](README.md)　｜　[使用データと出典](DATA-JA.md)　｜　[ウェブ附録](appendix/README.md)　｜　[旧図表番号との対応](#old-tables)
+[ウェブ附録トップ](README.md)　｜　[使用データと出典](DATA-JA.md)　｜　[分析方法と補足図表](appendix/README.md)　｜　[旧図表番号との対応](#old-tables)
 
 | 本文 | 計算手順と配布資料 |
 | --- | --- |
@@ -46,9 +46,9 @@ python match_fy2024.py --input inputs --out survey_results
 
 <a name="main-run"></a>
 
-## 本文用ZIPによる主分析
+## 主分析用ZIPの実行方法
 
-[本文用ZIP](ltci-fy2024-data-code.zip)を追加分析用ZIPと別のフォルダに展開する。Python 3.12系を用い、`run_all.py` のあるフォルダで次のコマンドを実行する。各コマンドの出力先にはまだ存在しないフォルダを指定する。
+[主分析用ZIP](ltci-fy2024-data-code.zip)を追加分析用ZIPと別のフォルダに展開する。Python 3.12系を用い、`run_all.py` のあるフォルダで次のコマンドを実行する。各コマンドの出力先にはまだ存在しないフォルダを指定する。
 
 ```bash
 python -m pip install -r requirements.txt
@@ -63,14 +63,14 @@ python -B run_all.py --out ../analysis-output --scope deterministic
 
 ### 図2・図3の作図と基礎数値
 
-本文用ZIPの展開先で次のコマンドを実行する。1行目で図2C・図3等の数値をCSVに出力する。2行目は配布データから直接計算し、`figures/` に `figure2.png` と `figure3.png` を作成する。図2Bは固定4対比の組合せを読み込み、再推定した結果を保存値と照合して描く。
+主分析用ZIPの展開先で次のコマンドを実行する。1行目で図2C・図3等の数値をCSVに出力する。2行目は配布データから直接計算し、`figures/` に `figure2.png` と `figure3.png` を作成する。図2Bは固定4対比の組合せを読み込み、再推定した結果を保存値と照合して描く。
 
 ```bash
 python -B run_figure4.py --out ../figure4-output
 python -B plot_figures.py --out ../figures
 ```
 
-`run_figure4.py` と一部の出力ファイル名には旧図番号が残っている。作図にはNoto Sans CJK JPの標準と太字を用いる。フォントを自動で検出できない場合は、2行目に `--regular /path/NotoSansCJK-Regular.ttc --bold /path/NotoSansCJK-Bold.ttc` を加え、実際のファイルの場所を指定する。詳しくは本文用ZIP内の `docs/FIGURE4_JA.md` を参照。
+`run_figure4.py` と一部の出力ファイル名には旧図番号が残っている。作図にはNoto Sans CJK JPの標準と太字を用いる。フォントを自動で検出できない場合は、2行目に `--regular /path/NotoSansCJK-Regular.ttc --bold /path/NotoSansCJK-Bold.ttc` を加え、実際のファイルの場所を指定する。詳しくは主分析用ZIP内の `docs/FIGURE4_JA.md` を参照。
 
 <a name="f2"></a>
 
@@ -105,7 +105,7 @@ python -B plot_figures.py --out ../figures
 
 ### 補足図S1・補足表S1　調整前の収納率
 
-- [補足図S1](appendix/results.md#figure-s1)の各点は、本文用ZIPの `data/common_input_1573.csv` の `collection_ratio_fraction` を100倍した値である。分布の集計では各保険者を等しく扱う。[列の定義と年報の参照箇所](DATA-JA.md#model-input)も参照。
+- [補足図S1](appendix/results.md#figure-s1)の各点は、主分析用ZIPの `data/common_input_1573.csv` の `collection_ratio_fraction` を100倍した値である。分布の集計では各保険者を等しく扱う。[列の定義と年報の参照箇所](DATA-JA.md#model-input)も参照。
 - 仮算定別の平均、中央値、分位点、収納率90％未満の保険者数は主分析の `exploration/external_work/rate_distributions.csv` の `provisional_yes`（あり）と `provisional_no`（なし）の行にある。調整前の平均の差（なし－あり）は＋0.111ppで、図2Aの調整後の差は＋0.591ppである。
 - [補足表S1](appendix/results.md#s1)には `descriptive/DESCRIPTIVE_NATIONAL1.csv` の全国値と、`descriptive/DESCRIPTIVE_CELLS20.csv` のうち保険者数が1以上の16区分を用いる。
 
@@ -113,7 +113,7 @@ python -B plot_figures.py --out ../figures
 
 ## 追加分析用ZIPによる再計算
 
-[追加分析用ZIP](ltci-fy2024-appendix-analysis.zip)の展開先で、`inputs/` に[全国納期一覧（CSV）](fy2024-insurer-payment-schedules.csv)と[本文用ZIP](ltci-fy2024-data-code.zip)を置く。ここでは本文用ZIPを展開せずに使う。[主分析](#main-run)と同じPython環境で次のコマンドを実行する。
+[追加分析用ZIP](ltci-fy2024-appendix-analysis.zip)の展開先で、`inputs/` に[全国納期一覧（CSV）](fy2024-insurer-payment-schedules.csv)と[主分析用ZIP](ltci-fy2024-data-code.zip)を置く。ここでは主分析用ZIPを展開せずに使う。[主分析](#main-run)と同じPython環境で次のコマンドを実行する。
 
 ```bash
 python recheck.py --zip inputs/ltci-fy2024-data-code.zip --schedule inputs/fy2024-insurer-payment-schedules.csv --out model_results
@@ -153,7 +153,7 @@ python recheck.py --zip inputs/ltci-fy2024-data-code.zip --schedule inputs/fy202
 - 各段で、仮算定なしの年9回（167保険者）又は年10回（268保険者）から比較対象を引く。各対比につき全国加法モデルと実在16セルモデルの2行、合わせて8行である。4対比は事後に選択し、多重性の調整や同等性検定は行っていない。
 - `table4_groups.csv` には両群の保険者数、都道府県数、両群がある都道府県数とその中の保険者数を収録した。[標準誤差・自由度と比較群の集計](appendix/methods.md#table4)に詳しい計算方法を記した。
 
-表4Aの2対比は本文用ZIPでも確認できる。次のコマンドを本文用ZIPの展開先で実行する。
+表4Aの2対比は主分析用ZIPでも確認できる。次のコマンドを主分析用ZIPの展開先で実行する。
 
 ```bash
 python -B contrast_extension/run_cell16_additional_contrasts.py --output-dir ../contrast-output
@@ -179,11 +179,11 @@ python -B contrast_extension/run_cell16_additional_contrasts.py --output-dir ../
 
 ## 補足表S5・S6と補足S7　補助比較と感度分析
 
-同じ都道府県で背景の近い保険者を選び、3通りの比較（P1～P3）を行った。比較相手を選ぶ際に許容する背景変数の差を「支持幅」といい、各変数の標準偏差（SD）を単位とする。[主分析](#main-run)の `support_selection/RETAINED_SETS.csv` に選定結果を示す。以下の推定と検定には本文用ZIPに収録した対象保険者のIDを使う。
+同じ都道府県で背景の近い保険者を選び、3通りの比較（P1～P3）を行った。比較相手を選ぶ際に許容する背景変数の差を「支持幅」といい、各変数の標準偏差（SD）を単位とする。[主分析](#main-run)の `support_selection/RETAINED_SETS.csv` に選定結果を示す。以下の推定と検定には主分析用ZIPに収録した対象保険者のIDを使う。
 
 ### Rを用いる分析の実行方法
 
-[本文用ZIP](ltci-fy2024-data-code.zip)の `sensitivity/README.md` に従って、R・stats 4.6.1、fwildclusterboot 0.14.3、dqrng 0.4.1を用意する。本文用ZIPの展開先で次のコマンドを実行する。`/path/to/R` にはR本体又はその起動スクリプトを指定する。`Rscript` は使用できない。
+[主分析用ZIP](ltci-fy2024-data-code.zip)の `sensitivity/README.md` に従って、R・stats 4.6.1、fwildclusterboot 0.14.3、dqrng 0.4.1を用意する。主分析用ZIPの展開先で次のコマンドを実行する。`/path/to/R` にはR本体又はその起動スクリプトを指定する。`Rscript` は使用できない。
 
 ```bash
 python -B run_all.py --out ../analysis-output-with-r --scope all --r-command /path/to/R
@@ -211,7 +211,7 @@ python -B run_all.py --out ../analysis-output-with-r --scope all --r-command /pa
 | 下側・上側の片側p値 | `BOUNDARIES.csv`（400行） | `j` は判定幅（pp）の100倍、`side` は下側（lower）又は上側（upper）。代表6幅は `j` が5、10、25、50、100、200の行から `official_p_unchanged` を読む。 |
 | 実使用数と保留の理由 | 同上 | `actual_M` は実使用数、`diagnostic_hold` は保留の有無、`hold_reasons` はその理由を示す。 |
 
-P2・P3は差の向きを反転するため、掲載時に上下の境界を入れ替え、対応する側のp値をそのまま用いる。どちらかの境界で診断上の保留があれば保留を優先する。保留がなければ、丸め前の片側p値が両境界とも1/60未満のときに通過とし、その他は非通過とする。詳細は[補足S-M3](appendix/methods.md#s-m3)・[S-M4](appendix/methods.md#s-m4)と本文用ZIPの `OUTPUT_DICTIONARY_JA.md` を参照。
+P2・P3は差の向きを反転するため、掲載時に上下の境界を入れ替え、対応する側のp値をそのまま用いる。どちらかの境界で診断上の保留があれば保留を優先する。保留がなければ、丸め前の片側p値が両境界とも1/60未満のときに通過とし、その他は非通過とする。詳細は[補足S-M3](appendix/methods.md#s-m3)・[S-M4](appendix/methods.md#s-m4)と主分析用ZIPの `OUTPUT_DICTIONARY_JA.md` を参照。
 
 <a name="s7"></a>
 
@@ -233,8 +233,8 @@ P2・P3は差の向きを反転するため、掲載時に上下の境界を入�
 | 旧表3A、旧表3B（旧補足表S10） | 重み別の比較は本文表3。上位16保険者の除外前後は補足表S2C。 |
 | 旧表4（旧補足表S4A） | 本文表4A。年6回との比較を本文表4Bに掲載。 |
 
-本文用ZIPの `docs/FIGURE_TABLE_CROSSWALK_JA.md` にも旧図表番号と各分析の対応を記した。
+主分析用ZIPの `docs/FIGURE_TABLE_CROSSWALK_JA.md` にも旧図表番号と各分析の対応を記した。
 
-[SHA256SUMS.txt](SHA256SUMS.txt)はこのファイル自身を除く配布ファイルの照合用である。一式を展開したフォルダで `sha256sum -c SHA256SUMS.txt` を実行する。本文用・作図用ZIPの展開後は、それぞれの `MANIFEST.sha256` で内容を照合できる。
+[SHA256SUMS.txt](SHA256SUMS.txt)はこのファイル自身を除く配布ファイルの照合用である。一式を展開したフォルダで `sha256sum -c SHA256SUMS.txt` を実行する。主分析用ZIPと全国図作図用ZIPの展開後は、それぞれの `MANIFEST.sha256` で内容を照合できる。
 
-[資料一覧](README.md)　｜　[使用データと出典](DATA-JA.md)　｜　[ウェブ附録の目次](appendix/README.md)
+[ウェブ附録トップ](README.md)　｜　[使用データと出典](DATA-JA.md)　｜　[分析方法と補足図表の目次](appendix/README.md)

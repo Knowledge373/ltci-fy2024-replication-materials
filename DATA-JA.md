@@ -1,6 +1,6 @@
 # 使用データと出典
 
-[資料一覧](README.md)　｜　[全国納期一覧](schedules/README.md)　｜　[ウェブ附録](appendix/README.md)　｜　[図表別の再現方法](PUBLIC-GUIDE-JA.md)
+[ウェブ附録トップ](README.md)　｜　[全国納期一覧](schedules/README.md)　｜　[分析方法と補足図表](appendix/README.md)　｜　[図表別の再現方法](PUBLIC-GUIDE-JA.md)
 
 保険者ごとの納期と仮算定の有無は[全国納期一覧](#schedule-columns)で、収納率・調定額・被保険者数は[分析用データ](#model-input)で確認できる。両資料は研究IDで対応する。
 
@@ -9,7 +9,7 @@
 | 資料 | 収録単位 | 照合に使う項目 |
 | --- | --- | --- |
 | 全国納期一覧（[Excel](fy2024-insurer-payment-schedules.xlsx)・[CSV](fy2024-insurer-payment-schedules.csv)） | 1,573保険者 | 研究ID |
-| [本文用ZIP](ltci-fy2024-data-code.zip)内の `data/common_input_1573.csv` | 1,573保険者 | `insref_id` |
+| [主分析用ZIP](ltci-fy2024-data-code.zip)内の `data/common_input_1573.csv` | 1,573保険者 | `insref_id` |
 | [行政区域と保険者の対応表](NATIONAL-MAP-JA.md#areas) | 行政区域 | `insref_id`。複数の区域が同じ保険者に対応する場合がある。 |
 | [介護保険事務調査の保険者別回答](MHLW-SURVEY-FY2024-JA.md#matching) | 1,571保険者 | 都道府県と保険者名。1対1で対応する1,570保険者を照合した。 |
 
@@ -35,7 +35,7 @@ Excelの「月別納期」シートとCSVは同じ列構成である。納期は
 
 ## 分析用データの15列
 
-保険者名から収納率を調べる場合は、全国納期一覧でA列の研究IDを確認し、本文用ZIPの `data/common_input_1573.csv` で同じIDの行を探す。第6列の `collection_ratio_fraction` を100倍すると、現年度普通徴収収納率（％）になる。
+保険者名から収納率を調べる場合は、全国納期一覧でA列の研究IDを確認し、主分析用ZIPの `data/common_input_1573.csv` で同じIDの行を探す。第6列の `collection_ratio_fraction` を100倍すると、現年度普通徴収収納率（％）になる。
 
 本文図2・図3と表3・表4の推定には、全1,573保険者のデータを用いた。月配置を区別する[補足表S8a](appendix/additional.md#s8a)では、全国納期一覧のE～P列も使用する。
 
@@ -65,7 +65,7 @@ Excelの「月別納期」シートとCSVは同じ列構成である。納期は
 
 全国納期一覧の対象は定例納期である。年報第14表では、年度途中の65歳到達・転入・徴収方法の変更等による普通徴収分を区別できないため、収納率はこれらを含む現年度の普通徴収全体で算出した。
 
-年齢別の割合の分母は2025年3月31日現在の第1号被保険者数で、特別徴収の対象者を含む。所得段階別の割合には第17表の集計対象者数を用いた。第2表と第17表の分母の違いは[ウェブ附録S-M1の末尾](appendix/definitions.md#variables)に記した。
+年齢別の割合の分母は2025年3月31日現在の第1号被保険者数で、特別徴収の対象者を含む。所得段階別の割合には第17表の集計対象者数を用いた。第2表と第17表の分母の違いは[S-M1の末尾](appendix/definitions.md#variables)に記した。
 
 <a name="weights"></a>
 
@@ -93,6 +93,6 @@ Excelの「月別納期」シートとCSVは同じ列構成である。納期は
 
 研究IDと都道府県コードは文字列として扱う。表計算ソフトでCSVを上書きすると、コードの先頭の0や数値の精度が失われる場合がある。再計算には配布時のファイルを用いる。
 
-国調査の出所は[保険者別回答の説明](MHLW-SURVEY-FY2024-JA.md#survey-source)、地図の原資料と利用条件は[全国図の出所](NATIONAL-MAP-JA.md#map-source)、第三者のコードとライセンスは本文用ZIPの `THIRD_PARTY_NOTICES.md` に記載した。
+国調査の出所は[保険者別回答の説明](MHLW-SURVEY-FY2024-JA.md#survey-source)、地図の原資料と利用条件は[全国図の出所](NATIONAL-MAP-JA.md#map-source)、第三者のコードとライセンスは主分析用ZIPの `THIRD_PARTY_NOTICES.md` に記載した。
 
-[資料一覧](README.md)　｜　[ウェブ附録の資料と文献](appendix/sources.md)　｜　[図表別の再現方法](PUBLIC-GUIDE-JA.md)
+[ウェブ附録トップ](README.md)　｜　[資料と文献](appendix/sources.md)　｜　[図表別の再現方法](PUBLIC-GUIDE-JA.md)

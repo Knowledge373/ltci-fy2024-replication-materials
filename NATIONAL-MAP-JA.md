@@ -1,10 +1,10 @@
 # 介護保険料の仮算定の全国分布（2024年度）
 
-[資料一覧](README.md)　｜　[拡大用の全国図（PNG）](national_map_fy2024.png)　｜　[A2判印刷用（PDF）](national_map_fy2024_print.pdf)　｜　[行政区域と保険者の対応表（CSV）](boundary_to_insurer.csv)
+[ウェブ附録トップ](README.md)　｜　[拡大用の全国図（PNG）](national_map_fy2024.png)　｜　[A2判印刷用（PDF）](national_map_fy2024_print.pdf)　｜　[行政区域と保険者の対応表（CSV）](boundary_to_insurer.csv)
 
 本文図1の図枠外にある島嶼も含め、全国1,573保険者の区域を示す。普通徴収の定例納期に仮算定を行う375保険者を黒、行わない1,198保険者を白で示した。灰色の斜線は分類対象外の区域である。
 
-[市町村名から保険者を調べる](#areas)　｜　[作図方法と出所](#map-source)
+[広域保険者の構成市町村から探す](schedules/areas.md)　｜　[行政区域と保険者の対応](#areas)　｜　[作図方法と出所](#map-source)
 
 [![2024年度の仮算定の全国分布。東京周辺と大阪・神戸周辺の拡大図を併記。](national_map_fy2024.png)](national_map_fy2024.png)
 
@@ -22,13 +22,9 @@
 
 全国納期一覧では、政令指定都市は市名、東京都の特別区は区名で掲載している。広域連合や一部事務組合が介護保険を運営する場合は、その団体名で掲載している。
 
-例えば、愛知県豊橋市の納期は「東三河広域連合」の欄にある。市町村名から保険者を調べる手順を示す。
+広域保険者とその納期は、[構成市町村一覧](schedules/areas.md)から調べられる。例えば愛知県豊橋市の保険者は[東三河広域連合](schedules/insurers.md#p-101010101010)で、2024年度は4月から隔月の年6回であった。
 
-1. [対応表（CSV）](boundary_to_insurer.csv)の `prefecture` で「愛知県」、`municipality` で「豊橋市」を選ぶ。
-2. `insurer_name` に「東三河広域連合」、`insref_id` に `insref-0950` とある。
-3. [全国納期一覧（Excel）](fy2024-insurer-payment-schedules.xlsx)の「月別納期」シートでC列の保険者名かA列の研究IDを検索する。[月配置別の保険者名](schedules/insurers.md#p-101010101010)でも確認できる。
-
-全国1,741市区町村のうち、1,534市区町村は単独で保険者となり、207市町村は39の広域保険者に属する。対応表では、政令指定都市の各区や広域保険者の構成市町村に同じ研究IDが付く。保険者数を求めるときは、`status` が `matched` の行を選び、`insref_id` の重複を除く。
+全国1,741市区町村のうち、1,534市区町村は単独で保険者となり、207市町村は39の広域保険者に属する。[対応表（CSV）](boundary_to_insurer.csv)では、政令指定都市の各区や広域保険者の構成市町村に同じ研究IDが付く。保険者数を求めるときは、`status` が `matched` の行を選び、`insref_id` の重複を除く。
 
 | 対応表の列 | 内容 |
 | --- | --- |
@@ -42,7 +38,7 @@
 
 ## 作図方法と出所
 
-国土交通省の行政区域データを保険者ごとに統合し、ランベルト正角円錐図法で投影した。区域の対応方法は[ウェブ附録S-M5](appendix/methods.md#s-m5)に示す。
+国土交通省の行政区域データを保険者ごとに統合し、ランベルト正角円錐図法で投影した。区域の対応方法は[S-M5](appendix/methods.md#s-m5)に示す。
 
 - 国土交通省「国土数値情報（行政区域データ）」[2024年版](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2024.html)（2024年1月1日時点、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)）
 - 国民健康保険中央会「全国介護保険者一覧」2024年5月版（[配布元の案内](https://www.seikyu-densou.jp/D/readme.html)）
@@ -51,8 +47,8 @@
 
 ## 全国図を再作成する場合
 
-[作図用ZIP](ltci-fy2024-map-reproduction.zip)に対応表、作図コード、実行手順を収録した。行政区域データは国土交通省から別途取得する。国民健康保険中央会の一覧の原本は同梱していない。
+[全国図作図用ZIP](ltci-fy2024-map-reproduction.zip)に対応表、作図コード、実行手順を収録した。行政区域データは国土交通省から別途取得する。国民健康保険中央会の一覧の原本は同梱していない。
 
 再作成の対象はこのページの全国図である。閲覧用PNGは2026年10月25日公開版と同じで、印刷用PDFはこの画像をA2判に収めたものである。作図コードが出力するPDFとは形式が異なる。
 
-[資料一覧](README.md)　｜　[納期回数別の月配置](schedules/README.md)　｜　[図表別の再現方法](PUBLIC-GUIDE-JA.md)
+[ウェブ附録トップ](README.md)　｜　[納期回数別の月配置](schedules/README.md)　｜　[図表別の再現方法](PUBLIC-GUIDE-JA.md)

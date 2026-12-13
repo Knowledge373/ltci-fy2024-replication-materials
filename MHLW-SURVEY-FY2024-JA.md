@@ -1,6 +1,6 @@
 # 介護保険事務調査と全国納期一覧の照合
 
-[資料一覧](README.md)　｜　[国調査の保険者別回答（CSV）](mhlw-fy2024-survey-monthly-collection-by-insurer.csv)　｜　[全国納期一覧（CSV）](fy2024-insurer-payment-schedules.csv)
+[ウェブ附録トップ](README.md)　｜　[国調査の保険者別回答（CSV）](mhlw-fy2024-survey-monthly-collection-by-insurer.csv)　｜　[全国納期一覧（CSV）](fy2024-insurer-payment-schedules.csv)
 
 [本文表2A](#comparison)は、厚生労働省の「令和6年度介護保険事務調査」（国調査）への回答と、著者が条例等から判定した仮算定の有無を照合した結果である。[本文表2B](#inquiries)は、両者が異なった111保険者に著者が2024年度の取扱いを尋ねた結果である。
 
@@ -18,7 +18,7 @@ CSVには、国調査の保険者番号、都道府県、保険者名と「実�
 | 0 | 実施なし | 1,109 |
 | 計 | | 1,571 |
 
-全国納期一覧の「研究採用分類」は、定例納期に仮額で徴収し、本算定時に残りの納付額を調整するかどうかを示す。例えば、転入者の課税情報が届くまでの間だけ暫定額を賦課する取扱いは仮算定に含めていない。[判定基準はウェブ附録S-M1](appendix/definitions.md#s-m1)に示した。
+全国納期一覧の「研究採用分類」は、定例納期に仮額で徴収し、本算定時に残りの納付額を調整するかどうかを示す。例えば、転入者の課税情報が届くまでの間だけ暫定額を賦課する取扱いは仮算定に含めていない。[判定基準はS-M1](appendix/definitions.md#s-m1)に示した。
 
 <a name="matching"></a>
 
@@ -73,4 +73,4 @@ CSVには、国調査の保険者番号、都道府県、保険者名と「実�
 
 厚生労働省が公表した[全国集計（訂正版、参考資料1頁・PDF 10頁）](https://www.mhlw.go.jp/content/001755179.pdf#page=10)にも、同じ項目の実施保険者数が掲載されている。
 
-[資料一覧](README.md)　｜　[使用データと出典](DATA-JA.md)　｜　[ウェブ附録](appendix/README.md)
+[ウェブ附録トップ](README.md)　｜　[使用データと出典](DATA-JA.md)　｜　[分析方法と補足図表](appendix/README.md)

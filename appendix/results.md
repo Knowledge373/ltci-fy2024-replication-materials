@@ -1,6 +1,6 @@
 # 納期回数・仮算定の有無別にみた収納率
 
-[附録目次](README.md)　｜　[資料一覧](../README.md)　｜　[図表別の再現方法](../PUBLIC-GUIDE-JA.md)　｜　[PDF（該当箇所 6～9頁）](../ltci-fy2024-supplement.pdf)
+[ウェブ附録トップ](../README.md)　｜　[分析方法と補足図表の目次](README.md)　｜　[図表別の再現方法](../PUBLIC-GUIDE-JA.md)　｜　[PDF（該当箇所 6～9頁）](../ltci-fy2024-supplement.pdf)
 
 [記述統計](#s1)　／　[調整前の分布](#figure-s1)　／　[重み別推定](#s2)　／　[上位16保険者の除外](#s2c)　／　[除外時の変化](#s3)　／　[共通差の分解](#s3a)　／　[固定4対比・追加3対比](#s4)
 
@@ -184,4 +184,4 @@
 
 ---
 
-[前へ　分析方法と地図の作成](methods.md)　｜　[附録目次](README.md)　｜　[次へ　補助比較、感度分析と同等性検定](sensitivity.md)
+[前へ　分析方法と地図の作成](methods.md)　｜　[分析方法と補足図表の目次](README.md)　｜　[次へ　補助比較、感度分析と同等性検定](sensitivity.md)
