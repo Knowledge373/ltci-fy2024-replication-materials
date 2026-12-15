@@ -1,6 +1,6 @@
 # 分析方法と補足図表
 
-[ウェブ附録トップ](../README.md)　｜　[通読・印刷用PDF（全13頁）](../ltci-fy2024-supplement.pdf)　｜　[図表別の再現方法](../PUBLIC-GUIDE-JA.md)
+[ウェブ附録トップ](../README.md)　｜　[通読・印刷用PDF（全16頁）](../ltci-fy2024-supplement.pdf)　｜　[図表別の再現方法](../PUBLIC-GUIDE-JA.md)
 
 ## 方法と資料
 
@@ -26,13 +26,15 @@
 | [S3](results.md#s3) | 全国8係数の情報集中と、都道府県・保険者を一つずつ除いた場合の変化 | 8 |
 | [S3a](results.md#s3a) | 仮算定なし－ありの共通差の分解 | 8 |
 | [S4A](results.md#s4a)・[S4B](results.md#s4b) | 実在16セルモデルの固定4対比（本文図2B）と追加3対比（同2C） | 9 |
-| [S5A](sensitivity.md#s5a) | 補助三比較の点推定値（小数第6位まで） | 9 |
+| [S5A](sensitivity.md#s5a) | 3つの補助比較の点推定値（小数第6位まで） | 9 |
 | [S5B](sensitivity.md#s5b)・[S5C](sensitivity.md#s5c) | 比較群の背景構成とOLSの予測範囲 | 10 |
 | [S6](sensitivity.md#s6) | 同等性検定の判定範囲と代表6幅の両片側p値 | 11 |
 | [S7](sensitivity.md#s7) | fractional logitの数値診断 | 11 |
 | [S8a](additional.md#s8a) | 月配置を区別した全国18セルモデルによる5対比 | 12 |
-| [S8b](additional.md#s8b) | 仮算定の分類を固定し、分類根拠に応じて分析対象を変えた追加分析 | 12 |
-| [資料と文献](sources.md#materials) | 公開資料、著者保管資料、[附録の引用文献](sources.md#references) | 13 |
+| [S8b](additional.md#s8b) | 分類根拠別の除外と、回答が異なった1件の除外・再分類 | 12 |
+| [S8c](additional.md#s8c) | 調整に用いる保険者の範囲と収納率差 | 13 |
+| [資料と文献](sources.md#materials) | 図表ごとに公開資料で確認できる範囲と[附録の引用文献](sources.md#references) | 14 |
+| [S9](cases.md#s9) | 普通徴収の納期変更と所得照会に伴う事務の事例 | 15～16 |
 
 節・図表番号はPDFと共通。頁はPDFの通し番号を示す。
 

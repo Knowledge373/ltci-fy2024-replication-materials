@@ -26,18 +26,18 @@ Excelの「月別納期」シートとCSVは同じ列構成である。納期は
 | A～D | 研究ID、都道府県、保険者名、対象年度 | 広域連合等は構成市町村をまとめて1保険者とした。 |
 | E～P | `2024-04`～`2025-03` | 分析月ごとの定例納期の数。1は納期あり、0は納期なし。欠測はない。 |
 | Q | 年間納期回数 | E～P列の合計。 |
-| R | 研究採用分類 | 定例納期における仮算定の「あり」「なし」。本文表1の「仮算定」に対応する。 |
+| R | 研究採用分類 | 主解析に用いた定例納期の仮算定の有無（本文表1）。[電話とメールで回答が異なった1件](appendix/definitions.md#s-m1a)は「なし」とした。 |
 | S | `provisional_none` | **1は仮算定なし、0は仮算定あり。** |
 
-[分析月と実際の納期限の関係](schedules/README.md#months)　｜　[仮算定の判定方法](appendix/definitions.md#s-m1)　｜　[国調査の回答との違い](MHLW-SURVEY-FY2024-JA.md)
+[分析月と実際の納期限の関係](schedules/README.md#months)　｜　[仮算定の判定方法](appendix/definitions.md#s-m1)　｜　[国調査への回答と本研究の分類との違い](MHLW-SURVEY-FY2024-JA.md)
 
 <a name="model-input"></a>
 
 ## 分析用データの15列
 
-保険者名から収納率を調べる場合は、全国納期一覧でA列の研究IDを確認し、主分析用ZIPの `data/common_input_1573.csv` で同じIDの行を探す。第6列の `collection_ratio_fraction` を100倍すると、現年度普通徴収収納率（％）になる。
+全国納期一覧のA列で調べたい保険者の研究IDを確認し、主分析用ZIPの `data/common_input_1573.csv` で同じIDの行を探す。第6列の `collection_ratio_fraction` を100倍すると、現年度普通徴収収納率（％）になる。
 
-本文図2・図3と表3・表4の推定には、全1,573保険者のデータを用いた。月配置を区別する[補足表S8a](appendix/additional.md#s8a)では、全国納期一覧のE～P列も使用する。
+本文図2・図3と表3・表4の推定には、全1,573保険者のデータを用いた。月配置を区別する[補足表S8a](appendix/additional.md#s8a)・[S8c](appendix/additional.md#s8c)では、全国納期一覧のE～P列も使用する。
 
 ### 保険者と制度
 
@@ -65,7 +65,7 @@ Excelの「月別納期」シートとCSVは同じ列構成である。納期は
 
 全国納期一覧の対象は定例納期である。年報第14表では、年度途中の65歳到達・転入・徴収方法の変更等による普通徴収分を区別できないため、収納率はこれらを含む現年度の普通徴収全体で算出した。
 
-年齢別の割合の分母は2025年3月31日現在の第1号被保険者数で、特別徴収の対象者を含む。所得段階別の割合には第17表の集計対象者数を用いた。第2表と第17表の分母の違いは[S-M1の末尾](appendix/definitions.md#variables)に記した。
+年齢別の割合の分母は2025年3月31日現在の第1号被保険者数で、特別徴収の対象者を含む。所得段階別の割合には第17表の集計対象者数を用いた。第2表と第17表で分母が異なる理由は[補足S-M1](appendix/definitions.md#variables)に示す。
 
 <a name="weights"></a>
 
@@ -81,9 +81,9 @@ Excelの「月別納期」シートとCSVは同じ列構成である。納期は
 
 金額は原表の千円単位の値を1,000倍して円に換算した。Tは普通徴収と特別徴収の現年度調定額の合計で、滞納繰越分は含まない。
 
-[本文表3](PUBLIC-GUIDE-JA.md#t3)と[補足表S2C](appendix/results.md#s2c)では、保険者等重み、Ao、N、代理量（N×Ao/T）の4通りを比較した。代理量は、年度末の第1号被保険者数に普通徴収の調定額割合を掛けて求めた。普通徴収の対象者を実際に数えた値とは異なる。
+[本文表3](PUBLIC-GUIDE-JA.md#t3)と[補足表S2C](appendix/results.md#s2c)では、各保険者を等しく扱う場合と、Ao、N、代理量（N×Ao/T）でそれぞれ重み付けする場合を比較した。代理量は年度末第1号被保険者数に普通徴収の調定額割合を掛けた値で、普通徴収対象者の実人数とは異なる。
 
-原表（e-Stat）　[第14表　財務](https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040491696&fileKind=0)　｜　[第17表　所得段階別人数](https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040491699&fileKind=0)　｜　[第2表　第1号被保険者数](https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040491650&fileKind=0)
+原表（e-Stat）　[第14表　保険料収納額](https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040491696&fileKind=0)　｜　[第17表　所得段階別第1号被保険者数](https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040491699&fileKind=0)　｜　[第2表　第1号被保険者数](https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040491650&fileKind=0)
 
 <a name="use"></a>
 
