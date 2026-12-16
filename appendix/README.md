@@ -31,7 +31,7 @@
 | [S6](sensitivity.md#s6) | 同等性検定の判定範囲と代表6幅の両片側p値 | 11 |
 | [S7](sensitivity.md#s7) | fractional logitの数値診断 | 11 |
 | [S8a](additional.md#s8a) | 月配置を区別した全国18セルモデルによる5対比 | 12 |
-| [S8b](additional.md#s8b) | 分類根拠別の除外と、回答が異なった1件の除外・再分類 | 12 |
+| [S8b](additional.md#s8b) | 分類根拠別の除外と、回答が一時異なった1件の除外・再分類 | 12 |
 | [S8c](additional.md#s8c) | 調整に用いる保険者の範囲と収納率差 | 13 |
 | [資料と文献](sources.md#materials) | 図表ごとに公開資料で確認できる範囲と[附録の引用文献](sources.md#references) | 14 |
 | [S9](cases.md#s9) | 普通徴収の納期変更と所得照会に伴う事務の事例 | 15～16 |

@@ -42,7 +42,7 @@ python match_fy2024.py --input inputs --out survey_results
 | `classification_table.csv` | 表2A。国調査で該当・本研究で仮算定なしが99保険者、国調査で非該当・本研究で仮算定ありが12保険者。 |
 | `first_month_table.csv` | [補足表S-M1b](appendix/definitions.md#s-m1b)。CSVでは初回分析月が8月と9月の保険者を分けて示し、附録では合算。 |
 
-**表2B・[補足表S-M1c](appendix/definitions.md#s-m1c)**　111保険者への個別照会の[集計表](MHLW-SURVEY-FY2024-JA.md#inquiries)に、回答71保険者と未確認40保険者の内訳を示す。照会の原記録は非公開のため、配布資料からは再集計できない。
+**表2B・[補足表S-M1c](appendix/definitions.md#s-m1c)**　111保険者への個別照会の[集計表](MHLW-SURVEY-FY2024-JA.md#inquiries)に、回答75保険者と未確認36保険者の内訳を示す。照会の原記録は非公開のため、配布資料からは再集計できない。
 
 <a name="main-run"></a>
 
@@ -175,7 +175,7 @@ python -B contrast_extension/run_cell16_additional_contrasts.py --output-dir ../
 
 [補足表S8b](appendix/additional.md#s8b)の表中では、仮算定の分類を固定したまま、[補足表S-M1a](appendix/definitions.md#s-m1a)の分類根拠に応じて分析対象を変えた。追加分析用ZIPで対象別の集計値（`S8b_sensitivity_aggregates.csv`）と計算手順（`routes.py`）を確認できる。除外対象の特定と再推定には、著者が保管する非公開の分類根拠台帳が必要である。
 
-電話とメールで回答が異なった1件については、①該当行のみを除外した場合、②全1,573件を残して該当行の `provisional_none` を1（なし）から0（あり）に変更した場合のそれぞれで、全国加法モデルと実在16セルモデルを再推定した。該当行の特定には著者保管の照会記録が必要である。この2通りの結果は補足表S8bの表下に示し、上記CSVには含めていない。
+電話とメールで回答が一時異なった1件については、①該当行のみを除外した場合、②全1,573件を残して該当行の `provisional_none` を1（なし）から0（あり）に変更した場合のそれぞれで、全国加法モデルと実在16セルモデルを再推定した。該当行の特定には著者保管の照会記録が必要である。この2通りの結果は補足表S8bの表下に示し、上記CSVには含めていない。
 
 <a name="s8c"></a>
 

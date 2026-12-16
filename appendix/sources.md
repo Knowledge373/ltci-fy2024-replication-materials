@@ -13,7 +13,7 @@
 | 全数の主解析、本文[表3](../PUBLIC-GUIDE-JA.md#t3)・[表4](../PUBLIC-GUIDE-JA.md#t4)、補足表[S3a](results.md#s3a)・[S8a](additional.md#s8a)・[S8c](additional.md#s8c) | 分析データとコードから再計算できる。 |
 | [本文表2A](../PUBLIC-GUIDE-JA.md#survey-run)・[補足表S-M1b](definitions.md#s-m1b) | [国調査の保険者別回答](../mhlw-fy2024-survey-monthly-collection-by-insurer.csv)と全国納期一覧から再集計できる。 |
 | [本文表2B](../MHLW-SURVEY-FY2024-JA.md#inquiries)・[補足表S-M1c](definitions.md#s-m1c) | 個別照会の集計を掲載した。原記録は非公開で、公開資料だけでは再集計できない。 |
-| [補足表S8b](additional.md#s8b) | 144件・334件を除いた集計値と手順を公開した。除外対象の特定には分類根拠台帳、回答が異なった1件の特定には照会記録が必要である。 |
+| [補足表S8b](additional.md#s8b) | 144件・334件を除いた集計値と手順を公開した。除外対象の特定には分類根拠台帳、回答が一時異なった1件の特定には照会記録が必要である。 |
 
 著者は分類根拠台帳と個別照会の原記録を保管している。保険者によっては分類根拠を直接確認できる公開URLがなく、資料収集から分類までの全工程は公開資料だけでは再現できない。[補足表S-M1a](definitions.md#s-m1a)の電話照会12件は著者の確認記録に基づき、回答内容の独立検証は行っていない。照会先の数は、送信履歴、フォームの記録、返信等を保険者単位で照合して集計した。
 

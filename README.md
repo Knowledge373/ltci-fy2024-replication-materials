@@ -19,7 +19,7 @@
 - 介護保険事務調査との[照合結果（本文表2A）](MHLW-SURVEY-FY2024-JA.md#comparison)と[111保険者への個別照会（本文表2B）](MHLW-SURVEY-FY2024-JA.md#inquiries)
 - [仮算定なしの年9回・年10回と、仮算定ありの年12回・年6回との比較（本文表4）](appendix/methods.md#table4)
 - [毎月納期を設ける場合の年8回・9回・10回・12回の比較（補足表S8a）](appendix/additional.md#s8a)
-- [分類根拠に応じた対象の絞り込みと、回答が異なった1件の除外・再分類（補足表S8b）](appendix/additional.md#s8b)
+- [分類根拠に応じた対象の絞り込みと、回答が一時異なった1件の除外・再分類（補足表S8b）](appendix/additional.md#s8b)
 - [年9回・年10回・年12回の比較で調整に用いる保険者の範囲を変えた結果（補足表S8c）](appendix/additional.md#s8c)
 - [納期の変更と所得照会に関する10事例（補足表S9）](appendix/cases.md#s9)
 
@@ -45,4 +45,4 @@
 
 表3・表4と補足表S3a・S8a・S8cを再計算するには、追加分析用ZIPを展開し、主分析用ZIP（未展開）と全国納期一覧のCSVを入力に使う。[必要なファイルと実行手順](PUBLIC-GUIDE-JA.md#model-run)　｜　[補足表S8cの再計算](PUBLIC-GUIDE-JA.md#s8c)
 
-本文表2Bの再集計には個別照会の原記録が必要である。補足表S8bで対象を絞るには分類根拠台帳、回答が異なった1件を特定するには照会記録を要する。いずれも著者が保管し、公開していない。[図表ごとに公開資料で確認できる範囲](appendix/sources.md#materials)
+本文表2Bの再集計には個別照会の原記録が必要である。補足表S8bで対象を絞るには分類根拠台帳、回答が一時異なった1件を特定するには照会記録を要する。いずれも著者が保管し、公開していない。[図表ごとに公開資料で確認できる範囲](appendix/sources.md#materials)
