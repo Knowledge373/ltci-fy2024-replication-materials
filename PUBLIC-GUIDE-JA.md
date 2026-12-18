@@ -42,7 +42,7 @@ python match_fy2024.py --input inputs --out survey_results
 | `classification_table.csv` | 表2A。国調査で該当・本研究で仮算定なしが99保険者、国調査で非該当・本研究で仮算定ありが12保険者。 |
 | `first_month_table.csv` | [補足表S-M1b](appendix/definitions.md#s-m1b)。CSVでは初回分析月が8月と9月の保険者を分けて示し、附録では合算。 |
 
-**表2B・[補足表S-M1c](appendix/definitions.md#s-m1c)**　111保険者への個別照会の[集計表](MHLW-SURVEY-FY2024-JA.md#inquiries)に、回答76保険者と未確認35保険者の内訳を示す。照会の原記録は非公開のため、配布資料からは再集計できない。
+**表2B・[補足表S-M1c](appendix/definitions.md#s-m1c)**　111保険者への個別照会の[集計表](MHLW-SURVEY-FY2024-JA.md#inquiries)に、回答77保険者と未確認34保険者の内訳を示す。照会の原記録は非公開のため、配布資料からは再集計できない。
 
 <a name="main-run"></a>
 
