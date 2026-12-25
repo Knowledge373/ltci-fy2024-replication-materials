@@ -60,7 +60,7 @@ python match_fy2024.py --input inputs --out survey_results
 `first_month_table.csv`<br>
 [補足表S-M1b](appendix/definitions.md#s-m1b)。CSVでは初回分析月が8月の保険者と9月の保険者を分けて示し、附録では合算した。
 
-**表2B・[補足表S-M1c](appendix/definitions.md#s-m1c)**　国調査への回答と本研究の分類が異なった111保険者に[個別照会](appendix/definitions.md#inquiry-method)を行い、2026年12月23日までに79保険者から文書回答を得た。残る32保険者は未確認である。[回答状況の内訳](MHLW-SURVEY-FY2024-JA.md#inquiries)は公表しているが、照会の原記録は非公開のため、配布資料だけでは再集計できない。
+**表2B・[補足表S-M1c](appendix/definitions.md#s-m1c)**　国調査への回答と本研究の分類が異なった111保険者に[個別照会](appendix/definitions.md#inquiry-method)を行い、2026年12月25日までに83保険者について文書により仮算定の有無を確認した。残る28保険者は未確認である。[回答状況の内訳](MHLW-SURVEY-FY2024-JA.md#inquiries)は公表しているが、照会の原記録は非公開のため、配布資料だけでは再集計できない。
 
 <a name="main-run"></a>
 
