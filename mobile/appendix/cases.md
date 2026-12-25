@@ -86,7 +86,7 @@
 
 年10回。1月2日以降の転入者や他市町村の住所地特例施設入所者等で、6月中旬発送分の作成時に所得等を確認できない場合は第6段階とし、7月中旬の更正通知で段階が変わり得る。
 
-出所　[介護保険の保険料（令和7年度版）8頁](https://www.city.yamato.lg.jp/material/files/group/37/kaigohokenno-hokenryouR07.pdf#page=8)
+出所　[介護保険の保険料（令和7年度版）8頁](sources.md#historical-s9)
 
 <a name="case-himeji"></a>
 
@@ -121,7 +121,7 @@
 
 7月の通知に向け、5月下旬に転入者と住所地特例者の所得を他市町村に文書で照会する。住所地特例者には、特別徴収と普通徴収の併用を避けるため、6月初めの計算前に仮の所得を入力する。
 
-出所　[介護保険賦課事務要領（2025年6月改定）17～18頁](https://www.city.warabi.saitama.jp/_res/projects/default_project/_page_/001/001/981/fuka2025.pdf#page=19)
+出所　[介護保険賦課事務要領（2025年6月改定）17～18頁](https://web.archive.org/web/20260306001144/https://www.city.warabi.saitama.jp/_res/projects/default_project/_page_/001/001/981/fuka2025.pdf#page=19)
 
 <a name="case-murakami"></a>
 
