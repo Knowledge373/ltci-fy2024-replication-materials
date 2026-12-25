@@ -251,13 +251,21 @@ python compare_s8c.py --input inputs --out s8c_results
 
 ### Rを用いる分析の実行方法
 
-[主分析用ZIP](../ltci-fy2024-data-code.zip)の `sensitivity/README.md` に従って、R・stats 4.6.1、fwildclusterboot 0.14.3、dqrng 0.4.1を用意する。主分析用ZIPの展開先で次のコマンドを実行する。`/path/to/R` にはR本体又はその起動スクリプトを指定する。`Rscript` は使用できない。
+[主分析用ZIP](../ltci-fy2024-data-code.zip)を展開し、[主解析](#main-run)と同じPython 3.12系の環境で、`run_all.py` のあるフォルダから実行する。R・stats 4.6.1、fwildclusterboot 0.14.3、dqrng 0.4.1を用いる。
+
+**Debian 13（amd64）で環境を構築する場合**　Python 3.12系の仮想環境を使う場合は、先に有効にしておく。作業用フォルダには空白を含まない新しいパスを指定する。次の手順で、Positが配布するR 4.6.1と指定版のパッケージを作業用フォルダに用意し、主解析と感度分析を実行する。必要なコンパイラと共有ライブラリはZIP内の `sensitivity/README.md` に示した。
 
 ```bash
-python -B run_all.py --out ../analysis-output-with-r --scope all --r-command /path/to/R
+python -m pip install -r requirements.txt
+python sensitivity/environment/setup_runtime.py --out ../r-runtime
+python -B run_all.py --scope all \
+  --out ../analysis-output-with-r \
+  --r-command ../r-runtime/run-r-local.sh
 ```
 
-このコマンドは主解析も実行する。以下のファイル名は `analysis-output-with-r/sensitivity/` を起点とする。
+**指定のR環境がある場合**　`setup_runtime.py` の実行を省き、`../r-runtime/run-r-local.sh` をR本体又はその起動スクリプトのパスに置き換える。`Rscript` は使用できない。
+
+`setup_runtime.py` を実行した場合は、`../r-runtime/SETUP_RECEIPT.json` の `status` が `PASS_PINNED_RUNTIME_BUILT` であることを確認する。以下のファイル名は `analysis-output-with-r/sensitivity/` を起点とする。`RUN_SUMMARY.json` の `status` が `COMPLETE_FULL_FIXED_SUPPORT` であれば、同等性検定を含む計算が完了している。
 
 ### 補足表S5　補助比較の結果
 
