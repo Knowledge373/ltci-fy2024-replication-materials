@@ -57,6 +57,7 @@ R Core Team (2026b) “glm: Fitting Generalized Linear Models; glm.control: Auxi
 - 熊本市オンブズマン（2021）「苦情申立ての趣旨に一部沿った事例（全文）」『令和2年度（2020年度）熊本市オンブズマン運営状況の報告』別掲資料，（4）「介護保険料の特別徴収」市からの回答，p.27。[PDF](https://www.city.kumamoto.jp/ombudsman/kiji00335991/5_35991_277717_up_NV8Q6IBC.pdf)（2026年12月15日最終確認）。
 - 甲賀市（2021）「国民健康保険税・介護保険料の納付回数が変わります」『広報こうか』第354号，2021年3月1日，p.26。[PDF](https://www.city.koka.lg.jp/secure/27384/P26-27.pdf)（2026年12月13日最終確認）。
 - 厚生労働省（2021）「意見照会の集約結果について」介護保険システム等標準化検討会（第1回）資料2，2021年8月18日，p.17（PDF p.18）。[PDF](https://www.mhlw.go.jp/content/12512000/000993747.pdf)（2026年12月12日最終確認）。
+- 厚生労働省老健局（2024）『介護保険システム標準仕様書』第3.0版，p.14，別紙1，pp.8–9。[本体](https://www.mhlw.go.jp/content/001233156.pdf#page=16)・[別紙1（業務フロー）](https://www.mhlw.go.jp/content/001233157.pdf#page=11)（2026年12月26日確認）。
 - 厚生労働省老健局（2026）「補足給付の現状について」介護保険制度における預貯金等の把握等に係る検討の場（第1回）資料2，2026年5月27日，p.6（PDF p.7）。[PDF](https://www.mhlw.go.jp/content/12303500/001704801.pdf)（2026年12月12日最終確認）。
 - 国土交通省（2024）「国土数値情報（行政区域データ）」N03（2024年1月1日時点）。[行政区域データ](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2024.html)（2026年10月22日最終確認）。
 - 新宿区（2021）『介護保険料について大切なお知らせ』，p.1。[PDF](https://www.city.shinjuku.lg.jp/content/000307128.pdf)（2026年12月13日最終確認）。
@@ -87,7 +88,7 @@ R Core Team (2026b) “glm: Fitting Generalized Linear Models; glm.control: Auxi
 事例の年次は原資料のままとし、2026年度版へ書き換えていない。URLの変更・消失に伴い、参照先を整理した（2026年12月25日）。
 
 - **大和市（2025年度）**『介護保険の保険料（令和7年度版）』8頁。2026年12月15日の確認時のURL：`https://www.city.yamato.lg.jp/material/files/group/37/kaigohokenno-hokenryouR07.pdf#page=8`。現在は原URLからPDFを取得できない。旧版の検索キャッシュで該当頁における所得情報未確認者の第6段階での賦課と7月の更正通知の記述を確認したが、原PDFの再取得は未確認である。 なお、[令和8年度版8頁](https://www.city.yamato.lg.jp/material/files/group/37/kaigohoken-hokenryouR08.pdf#page=8)に翌年度も同様の取扱いが記載されている（旧版とは別の資料）。
-- **蕨市（2025年6月改定）**『介護保険賦課事務要領』17～18頁（PDF 19頁以降）。2026年12月15日の確認時のURL：`https://www.city.warabi.saitama.jp/_res/projects/default_project/_page_/001/001/981/fuka2025.pdf#page=19`。旧版原PDFは[Internet Archiveの2026年3月6日保存版](https://web.archive.org/web/20260306001144id_/https://www.city.warabi.saitama.jp/_res/projects/default_project/_page_/001/001/981/fuka2025.pdf#page=19)から再取得し、表紙と該当頁を照合した。SHA-256：`32b20f37c5dab80273de9a9acb1f3fddb6bf9023b6ecbde427a58db133f6ce75`。原本は著者保管とし、ここではリンクを掲載する。
+- **蕨市（2025年6月改定）**『介護保険賦課事務要領』17～19、21～22頁（PDF同頁）。2026年12月15日の確認時のURL：`https://www.city.warabi.saitama.jp/_res/projects/default_project/_page_/001/001/981/fuka2025.pdf#page=19`。旧版原PDFは[Internet Archiveの2026年3月6日保存版](https://web.archive.org/web/20260306001144id_/https://www.city.warabi.saitama.jp/_res/projects/default_project/_page_/001/001/981/fuka2025.pdf#page=17)から再取得し、表紙と該当頁を照合した（2026年12月26日に追加箇所を確認）。SHA-256：`32b20f37c5dab80273de9a9acb1f3fddb6bf9023b6ecbde427a58db133f6ce75`。原本は著者保管とし、ここではリンクを掲載する。
 
 ---
 
