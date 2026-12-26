@@ -8,7 +8,6 @@
 
 [補足表S8c　納期の比較](appendix/additional.md#s8c)  
 [補足表S8d　都道府県除外感度分析](appendix/additional.md#s8d)  
-[補足表S8d　都道府県除外感度分析](appendix/additional.md#s8d)  
 [補足表S9　納期変更と所得照会の10事例](appendix/cases.md#s9)
 
 [通読・印刷用PDF（全16頁）](../ltci-fy2024-supplement.pdf)　｜　[補足図表の目次](appendix/README.md)　｜　[全国図](NATIONAL-MAP-JA.md)　｜　[図表別の再現方法](PUBLIC-GUIDE-JA.md)
