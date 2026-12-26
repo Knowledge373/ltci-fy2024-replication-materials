@@ -28,6 +28,7 @@
 | [S8a](appendix/additional.md#s8a) | 毎月納期を設ける場合の年8回・年9回・年10回・年12回の比較 |
 | [S8b](appendix/additional.md#s8b) | 分類根拠に応じて対象を絞った分析と、電話とメールで回答が一時異なった1件の除外・再分類 |
 | [S8c](appendix/additional.md#s8c) | 仮算定なしの7月開始・年9回と6月開始・年10回、仮算定ありの4月開始・年12回の比較（各対比で調整対象を6通りに変更） |
+| [S8d](appendix/additional.md#s8d) | 年9回－年12回の都道府県除外感度分析（113通り） |
 | [S9](appendix/cases.md#s9) | 納期の変更と所得照会に関する10事例と出典 |
 
 **年9回の比較対象**　本文図2・表4では、仮算定なしの年9回は開始月を問わず167保険者とした。補足表S8a・S8cでは、このうち[7月から翌3月まで毎月納期を設ける157保険者](schedules/README.md#filter)に限った。S8cでは比較条件に応じて対象をさらに絞った。
@@ -55,7 +56,7 @@
 | 図2・図3、補足表S1～S4（S3aを除く） | [主分析用ZIP](ltci-fy2024-data-code.zip) | [主解析](PUBLIC-GUIDE-JA.md#main-run)と[図2・図3の作図](PUBLIC-GUIDE-JA.md#figures)を別々に実行する。 |
 | 補足表S5・S6、補足S7 | [主分析用ZIP](ltci-fy2024-data-code.zip) | [Rを用いる分析](PUBLIC-GUIDE-JA.md#s5)の手順に従う。 |
 | 表2A・補足表S-M1b | [追加分析用ZIP](ltci-fy2024-appendix-analysis.zip) | [全国納期一覧CSV](fy2024-insurer-payment-schedules.csv)と[国調査の保険者別回答CSV](mhlw-fy2024-survey-monthly-collection-by-insurer.csv)を用いる。[照合手順](PUBLIC-GUIDE-JA.md#survey-run) |
-| 表3・表4、補足表S3a・S8a・S8c | [追加分析用ZIP](ltci-fy2024-appendix-analysis.zip) | [全国納期一覧CSV](fy2024-insurer-payment-schedules.csv)と[主分析用ZIP](ltci-fy2024-data-code.zip)（未展開）を使う。[表3・表4・S3a・S8a](PUBLIC-GUIDE-JA.md#model-run)と[S8c](PUBLIC-GUIDE-JA.md#s8c)は別々に実行する。 |
+| 表3・表4、補足表S3a・S8a・S8c・S8d | [追加分析用ZIP](ltci-fy2024-appendix-analysis.zip) | [全国納期一覧CSV](fy2024-insurer-payment-schedules.csv)と[主分析用ZIP](ltci-fy2024-data-code.zip)（未展開）を使う。[表3・表4・S3a・S8a](PUBLIC-GUIDE-JA.md#model-run)・[S8c](PUBLIC-GUIDE-JA.md#s8c)・[S8d](PUBLIC-GUIDE-JA.md#s8d)は別々に実行する。 |
 
 [表2B・補足表S-M1c](appendix/definitions.md#s-m1c)の再集計には個別照会の原記録が、[補足表S8b](PUBLIC-GUIDE-JA.md#subset)の除外・再分類を再現するには分類根拠台帳や照会記録が必要である。これらの原資料は公開していない。
 

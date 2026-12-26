@@ -7,6 +7,8 @@
 [本文の図表から探す](#figures)　[データと再現手順](#files)
 
 [補足表S8c　納期の比較](appendix/additional.md#s8c)  
+[補足表S8d　都道府県除外感度分析](appendix/additional.md#s8d)  
+[補足表S8d　都道府県除外感度分析](appendix/additional.md#s8d)  
 [補足表S9　納期変更と所得照会の10事例](appendix/cases.md#s9)
 
 [通読・印刷用PDF（全16頁）](../ltci-fy2024-supplement.pdf)　｜　[補足図表の目次](appendix/README.md)　｜　[全国図](NATIONAL-MAP-JA.md)　｜　[図表別の再現方法](PUBLIC-GUIDE-JA.md)
@@ -43,6 +45,8 @@
 **[S8b](appendix/additional.md#s8b)**　分類根拠に応じて対象を絞った分析と、電話とメールで回答が一時異なった1件の除外・再分類
 
 **[S8c](appendix/additional.md#s8c)**　仮算定なしの7月開始・年9回と6月開始・年10回、仮算定ありの4月開始・年12回の比較（各対比で調整対象を6通りに変更）
+
+**[S8d](appendix/additional.md#s8d)**　年9回－年12回の都道府県除外感度分析（113通り）
 
 **[S9](appendix/cases.md#s9)**　納期の変更と所得照会に関する10事例と出典
 
@@ -129,9 +133,9 @@
 
 [全国納期一覧CSV](../fy2024-insurer-payment-schedules.csv)と[国調査の保険者別回答CSV](../mhlw-fy2024-survey-monthly-collection-by-insurer.csv)を用いる。[照合手順](PUBLIC-GUIDE-JA.md#survey-run)
 
-**表3・表4、補足表S3a・S8a・S8c**　[追加分析用ZIP](../ltci-fy2024-appendix-analysis.zip)
+**表3・表4、補足表S3a・S8a・S8c・S8d**　[追加分析用ZIP](../ltci-fy2024-appendix-analysis.zip)
 
-[全国納期一覧CSV](../fy2024-insurer-payment-schedules.csv)と[主分析用ZIP](../ltci-fy2024-data-code.zip)（未展開）を使う。[表3・表4・S3a・S8a](PUBLIC-GUIDE-JA.md#model-run)と[S8c](PUBLIC-GUIDE-JA.md#s8c)は別々に実行する。
+[全国納期一覧CSV](../fy2024-insurer-payment-schedules.csv)と[主分析用ZIP](../ltci-fy2024-data-code.zip)（未展開）を使う。[表3・表4・S3a・S8a](PUBLIC-GUIDE-JA.md#model-run)・[S8c](PUBLIC-GUIDE-JA.md#s8c)・[S8d](PUBLIC-GUIDE-JA.md#s8d)は別々に実行する。
 
 [表2B・補足表S-M1c](appendix/definitions.md#s-m1c)の再集計には個別照会の原記録が、[補足表S8b](PUBLIC-GUIDE-JA.md#subset)の除外・再分類を再現するには分類根拠台帳や照会記録が必要である。これらの原資料は公開していない。
 

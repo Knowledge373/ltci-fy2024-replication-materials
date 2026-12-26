@@ -8,7 +8,7 @@
 
 [全国納期一覧](../../fy2024-insurer-payment-schedules.xlsx)、[分析用の固定入力データ](../DATA-JA.md#model-input)（1,573保険者・15列）、変数辞書、コードを公開した。[図表別の再現方法](../PUBLIC-GUIDE-JA.md)に必要なファイルと手順を示す。
 
-**全数の主解析、本文[表3](../PUBLIC-GUIDE-JA.md#t3)・[表4](../PUBLIC-GUIDE-JA.md#t4)、補足表[S3a](results.md#s3a)・[S8a](additional.md#s8a)・[S8c](additional.md#s8c)**  
+**全数の主解析、本文[表3](../PUBLIC-GUIDE-JA.md#t3)・[表4](../PUBLIC-GUIDE-JA.md#t4)、補足表[S3a](results.md#s3a)・[S8a](additional.md#s8a)・[S8c](additional.md#s8c)・[S8d](additional.md#s8d)**  
 分析データとコードから再計算できる。
 
 **[本文表2A](../PUBLIC-GUIDE-JA.md#survey-run)・[補足表S-M1b](definitions.md#s-m1b)**  

@@ -41,7 +41,7 @@ Excelの「月別納期」シートとCSVは同じ列構成である。定例納
 
 全国納期一覧のA列で調べたい保険者の研究IDを確認し、主分析用ZIPの `data/common_input_1573.csv` で同じIDの行を探す。第6列の `collection_ratio_fraction` を100倍すると、現年度普通徴収収納率（％）が得られる。
 
-本文図2・図3と表3・表4の推定には、全1,573保険者のデータを用いた。月配置を区別する[補足表S8a](appendix/additional.md#s8a)・[S8c](appendix/additional.md#s8c)では、全国納期一覧のE～P列も使用する。
+本文図2・図3と表3・表4の推定には、全1,573保険者のデータを用いた。月配置を区別する[補足表S8a](appendix/additional.md#s8a)・[S8c](appendix/additional.md#s8c)・[S8d](appendix/additional.md#s8d)では、全国納期一覧のE～P列も使用する。
 
 ### 保険者と制度
 

@@ -78,6 +78,9 @@ fractional logitの数値診断
 **[S8c](additional.md#s8c)**　PDF 13頁  
 7月開始・年9回、6月開始・年10回、4月開始・年12回の比較（各対比で調整対象を6通りに変更）
 
+**[S8d](additional.md#s8d)**　PDF 13頁  
+7月開始・年9回と4月開始・年12回の都道府県除外感度分析（113通り）
+
 **[資料と文献](sources.md#materials)**　PDF 14頁  
 図表ごとに公開資料で確認できる範囲と[附録の引用文献](sources.md#references)
 
