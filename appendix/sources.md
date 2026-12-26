@@ -52,6 +52,7 @@ R Core Team (2026b) “glm: Fitting Generalized Linear Models; glm.control: Auxi
 
 以下のリンクと最終確認日は、本研究で参照した当時の記録である。最終確認日は現在のリンクの到達性を保証するものではない。
 
+- 伊野町・吾北村・本川村合併協議会（2004）『合併協定書関係資料』，p.15（PDF p.17）。[PDF](https://www.town.ino.kochi.jp/igh/siryo/kyoteisiryo.pdf#page=17)（2026年12月26日確認）。
 - 会計検査院（2024）『マイナンバー制度における地方公共団体による情報照会の実施状況について』2024年5月，図表2-10，別図表3。[報告書](https://report.jbaudit.go.jp/org/r05/ZUIJI1/2023-r05-Z1000-0.htm)（2026年12月13日最終確認）。
 - 柏市（2026）「介護保険料の通知と納付方法（特別徴収・普通徴収）」2026年4月1日更新。[公表資料](https://www.city.kashiwa.lg.jp/kourei/kaigo/kaigohoken/hokenryo/hokenryo.html)（2026年12月15日最終確認）。
 - 熊本市オンブズマン（2021）「苦情申立ての趣旨に一部沿った事例（全文）」『令和2年度（2020年度）熊本市オンブズマン運営状況の報告』別掲資料，（4）「介護保険料の特別徴収」市からの回答，p.27。[PDF](https://www.city.kumamoto.jp/ombudsman/kiji00335991/5_35991_277717_up_NV8Q6IBC.pdf)（2026年12月15日最終確認）。
