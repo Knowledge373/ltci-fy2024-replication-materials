@@ -59,6 +59,7 @@ R Core Team (2026b) “glm: Fitting Generalized Linear Models; glm.control: Auxi
 - 厚生労働省（2021）「意見照会の集約結果について」介護保険システム等標準化検討会（第1回）資料2，2021年8月18日，p.17（PDF p.18）。[PDF](https://www.mhlw.go.jp/content/12512000/000993747.pdf)（2026年12月12日最終確認）。
 - 厚生労働省老健局（2026）「補足給付の現状について」介護保険制度における預貯金等の把握等に係る検討の場（第1回）資料2，2026年5月27日，p.6（PDF p.7）。[PDF](https://www.mhlw.go.jp/content/12303500/001704801.pdf)（2026年12月12日最終確認）。
 - 国土交通省（2024）「国土数値情報（行政区域データ）」N03（2024年1月1日時点）。[行政区域データ](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2024.html)（2026年10月22日最終確認）。
+- 新宿区（2021）『介護保険料について大切なお知らせ』，p.1。[PDF](https://www.city.shinjuku.lg.jp/content/000307128.pdf)（2026年12月13日最終確認）。
 - 世田谷区（2024）「世田谷区介護保険条例の一部を改正する条例」2024年11月12日委員会資料，pp.1–3。[PDF](https://www.city.setagaya.lg.jp/documents/20894/1-1.pdf)（2026年12月12日最終確認）。
 - 世田谷区（2025）「令和7年度介護保険料額決定通知書の発送時期が6月から7月に変わります」区のおしらせ「せたがや」2025年6月15日号，2面。[広報誌](https://www.city.setagaya.lg.jp/kuhou/oshirase20250615/p02.html)（2026年12月12日最終確認）。
 - 野口真一（2017）『平成28年度 甲賀市包括外部監査報告書 市税等歳入の賦課及び徴収に関する事務の執行について』2017年3月，pp.109–110。[PDF](https://www.city.koka.lg.jp/secure/17545/28gaibukansa_houkoku.pdf)（2026年12月13日最終確認）。
