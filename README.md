@@ -1,0 +1,63 @@
+# ウェブ附録
+
+**介護保険料の普通徴収における仮算定・納期回数と現年度収納率の関連**  
+―2024年度の全1,573介護保険者の納期一覧と横断分析―
+
+**[スマホ版](mobile/README.md)**　｜　[通読・印刷用PDF（全16頁）](ltci-fy2024-supplement.pdf)　｜　[補足図表の目次](appendix/README.md)　｜　[全国図](NATIONAL-MAP-JA.md)　｜　[図表別の再現方法](PUBLIC-GUIDE-JA.md)
+
+## 全国納期一覧
+
+2024年度の第1号被保険者の普通徴収について、全1,573保険者の仮算定の有無と定例納期の回数・月配置を一覧にした。納期の月配置は82通りであった。
+
+| 調べたいこと | 参照先 |
+| --- | --- |
+| 市区町村ごとの納期 | [保険者名から探す](schedules/insurers.md)・[広域保険者の構成市町村から探す](schedules/areas.md) |
+| 納期回数と月配置の組合せ | [納期回数別の月配置](schedules/README.md#patterns)・[分析月と実際の納期限の関係](schedules/README.md#months) |
+| 保険者別のデータ | [Excel](fy2024-insurer-payment-schedules.xlsx)・[CSV](fy2024-insurer-payment-schedules.csv)・[各列の定義](DATA-JA.md#schedule-columns) |
+
+## 分析方法と補足図表
+
+[仮算定の判定基準](appendix/definitions.md#s-m1)　｜　[初回分析月が6月の359保険者の分類根拠](appendix/definitions.md#s-m1a)
+
+国の介護保険事務調査への回答と本研究の分類が異なった111保険者に照会し、2026年12月28日までに85保険者について文書により定例納期の仮算定の有無を確認し、85保険者すべてで本研究の分類と一致した。残る26保険者は未確認である。
+
+[国調査との照合](MHLW-SURVEY-FY2024-JA.md#comparison)　｜　[照会事項と回答の数え方](appendix/definitions.md#inquiry-method)　｜　[回答状況の内訳](appendix/definitions.md#s-m1c)
+
+| 補足表 | 比較の内容と事例 |
+| --- | --- |
+| [S8a](appendix/additional.md#s8a) | 毎月納期を設ける場合の年8回・年9回・年10回・年12回の比較 |
+| [S8b](appendix/additional.md#s8b) | 分類根拠に応じて分析対象を変えた場合の推定結果 |
+| [S8c](appendix/additional.md#s8c) | 仮算定なしの7月開始・年9回と6月開始・年10回、仮算定ありの4月開始・年12回の比較（各対比で調整対象を6通りに変更） |
+| [S8d](appendix/additional.md#s8d) | 年9回－年12回の都道府県除外感度分析（113通り） |
+| [S9](appendix/cases.md#s9) | 納期の変更と所得照会に関する10事例と出典 |
+
+**年9回の比較対象**　本文図2・表4では、仮算定なしの年9回は開始月を問わず167保険者とした。補足表S8a・S8cでは、このうち[7月から翌3月まで毎月納期を設ける157保険者](schedules/README.md#filter)に限った。S8cでは比較条件に応じて対象をさらに絞った。
+
+## 本文の図表から探す
+
+| 本文 | 関連資料 | 集計・推定手順 |
+| --- | --- | --- |
+| 表1　定例納期の主な月配置と仮算定の有無別にみた納期回数 | [全82通りの内訳](schedules/README.md#patterns) | [月別・回数別の集計](PUBLIC-GUIDE-JA.md#t1) |
+| 図1　普通徴収における仮算定の全国分布（2024年度） | [島嶼を含む全国図](NATIONAL-MAP-JA.md)・[A2判PDF](national_map_fy2024_print.pdf) | [作図方法と出所](NATIONAL-MAP-JA.md#map-source) |
+| 表2　介護保険事務調査への回答と定例納期の仮算定の有無 | [A　国調査との照合](MHLW-SURVEY-FY2024-JA.md#comparison)・[B　個別照会への回答状況](MHLW-SURVEY-FY2024-JA.md#inquiries) | [照合と個別照会](PUBLIC-GUIDE-JA.md#t2) |
+| 図2　仮算定の有無・納期回数と調整後収納率の差 | [調整前の分布](appendix/results.md#figure-s1)・[全国加法モデル](appendix/results.md#s2)・[実在16セルモデル](appendix/results.md#s4) | [各対比の推定](PUBLIC-GUIDE-JA.md#f2) |
+| 図3　仮算定の有無・納期回数別の調整後収納率差（仮算定なし・年8回基準） | [16通りの組合せと保険者数](appendix/results.md#s1) | [基準との差と作図](PUBLIC-GUIDE-JA.md#f3) |
+| 表3　重み別にみた全国加法モデルの調整後収納率差 | [年4～7回と年8回の比較](appendix/results.md#s2a1)・[調定額上位16保険者を除いた場合](appendix/results.md#s2c) | [4通りの重みによる推定](PUBLIC-GUIDE-JA.md#t3) |
+| 表4　仮算定なしの年9回・年10回と仮算定ありの年12回・年6回の比較 | [推定値](appendix/methods.md#table4)・[比較群の内訳](appendix/methods.md#table4-groups)・[CSV](table4_additive_cell16.csv) | [両モデルの推定](PUBLIC-GUIDE-JA.md#t4) |
+
+## 使用データと分析結果の再現方法
+
+[使用データと出典](DATA-JA.md)　｜　[公開資料で確認できる範囲](appendix/sources.md#materials)　｜　[ファイルの照合（SHA-256）](PUBLIC-GUIDE-JA.md#checksums)
+
+| 図表 | 使用する資料 | 集計・分析方法 |
+| --- | --- | --- |
+| 表1 | [全国納期一覧（Excel）](fy2024-insurer-payment-schedules.xlsx) | [月配置と納期回数の集計](PUBLIC-GUIDE-JA.md#t1) |
+| 図1の関連資料（公開用全国図） | [全国図作図用資料](ltci-fy2024-map-reproduction.zip)・国土交通省の[行政区域データ](NATIONAL-MAP-JA.md#map-source) | 全国図の作成 |
+| 図2・図3、補足表S1～S4（S3aを除く） | [主分析用資料](ltci-fy2024-data-code.zip) | [主分析](PUBLIC-GUIDE-JA.md#main-run)と[図2・図3の作成](PUBLIC-GUIDE-JA.md#figures) |
+| 補足表S5・S6、補足S7 | [主分析用資料](ltci-fy2024-data-code.zip) | [Rを用いた分析](PUBLIC-GUIDE-JA.md#s5) |
+| 表2A・補足表S-M1b | [追加分析用資料](ltci-fy2024-appendix-analysis.zip)・[全国納期一覧](fy2024-insurer-payment-schedules.csv)・[国調査の保険者別回答](mhlw-fy2024-survey-monthly-collection-by-insurer.csv) | [国調査との照合](PUBLIC-GUIDE-JA.md#survey-run) |
+| 表3・表4、補足表S3a・S8a・S8c・S8d | [追加分析用資料](ltci-fy2024-appendix-analysis.zip)・[全国納期一覧](fy2024-insurer-payment-schedules.csv)・[主分析用資料](ltci-fy2024-data-code.zip) | [各図表の再計算](PUBLIC-GUIDE-JA.md#model-run)（[S8c](PUBLIC-GUIDE-JA.md#s8c)・[S8d](PUBLIC-GUIDE-JA.md#s8d)） |
+
+[表2B・補足表S-M1c](appendix/definitions.md#s-m1c)の再集計には個別照会の原記録が、[補足表S8b](PUBLIC-GUIDE-JA.md#subset)の除外対象を特定して再推定するには分類根拠台帳が必要である。これらの原資料は公開していない。
+
+[引用と利用上の注意](DATA-JA.md#use)　｜　[SHA-256一覧](SHA256SUMS.txt)
